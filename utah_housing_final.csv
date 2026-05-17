@@ -1,0 +1,849 @@
+location,Address of the house,Number bathroom,Number bedrooms,Square Footage,Backyard: Yes/No,Price
+Lehi,"995 N Titan Dr, Lehi, UT 84043",6.0,5.0,6759.0,Unknown,2199900.0
+Lehi,"965 N 400th St E, Lehi, UT 84043",2.0,3.0,1504.0,Unknown,475000.0
+Lehi,"3285 W Sherwin Cir, Lehi, UT 84043",4.0,5.0,3822.0,Unknown,907000.0
+Lehi,"1075 N 200th St E, Lehi, UT 84043",2.0,4.0,2786.0,Unknown,585000.0
+Lehi,"769 S 1275 W, Lehi, UT 84043",4.0,6.0,4523.0,Unknown,1499000.0
+Lehi,"2016 N Nuttall Dr, Lehi, UT 84043",3.0,6.0,4335.0,Unknown,900000.0
+Lehi,"2290 N 1060th St E, Lehi, UT 84043",4.0,5.0,2748.0,Unknown,586000.0
+Lehi,"1433 N 1250 E, Lehi, UT 84043",3.0,5.0,2621.0,Unknown,575000.0
+Lehi,"626 W Parkview Dr, Lehi, UT 84043",4.0,6.0,3980.0,Unknown,995000.0
+Lehi,Another home for you,,,,Unknown,
+Lehi,"3973 N 900 W, Lehi, UT 84043",2.0,4.0,4595.0,Unknown,810000.0
+Lehi,"2796 N 900th St E, Lehi, UT 84043",4.0,7.0,4384.0,Unknown,1477000.0
+Lehi,"3747 W Drexler Dr, Lehi, UT 84043",3.0,3.0,1733.0,Unknown,448000.0
+Lehi,"359 W 3050 N, Lehi, UT 84043",4.0,5.0,3319.0,Unknown,769000.0
+Lehi,"2568 W 2350 N, Lehi, UT 84043",4.0,4.0,2629.0,Unknown,585900.0
+Lehi,"1109 W Autumn View Cir, Lehi, UT 84043",8.0,6.0,6167.0,Unknown,1999900.0
+Lehi,"2137 W Northridge Dr, Lehi, UT 84043",4.0,5.0,3104.0,Unknown,799999.0
+Lehi,"1633 N 2340th St W, Lehi, UT 84043",3.0,4.0,1660.0,Unknown,529000.0
+Lehi,"4147 N Bay Cir, Lehi, UT 84043",3.0,5.0,2088.0,Unknown,500000.0
+Lehi,"766 E 3050th St N, Lehi, UT 84043",4.0,5.0,3580.0,Unknown,815000.0
+Lehi,"2101 W 1835th St N, Lehi, UT 84043",3.0,5.0,1946.0,Unknown,550000.0
+Lehi,"592 S 2150 W, Lehi, UT 84043",4.0,6.0,5004.0,Unknown,999999.0
+Lehi,"1374 W 1800th St N, Lehi, UT 84043",2.0,3.0,1301.0,Unknown,475000.0
+Lehi,"153 W 2040th St N, Lehi, UT 84043",5.0,7.0,4128.0,Unknown,985000.0
+Lehi,"2883 W Parkside Dr, Lehi, UT 84043",6.0,6.0,6627.0,Unknown,1899000.0
+Lehi,"1872 S Country Ln W, Lehi, UT 84043",6.0,6.0,6385.0,Unknown,1599000.0
+Lehi,"319 W 2325th St N, Lehi, UT 84043",3.0,5.0,2430.0,Unknown,550000.0
+Lehi,"4472 N Pheasant Ridge Trl E, Lehi, UT 84043",4.0,6.0,2877.0,Unknown,655000.0
+Lehi,"1438 N Trinnaman Ln W, Lehi, UT 84043",3.0,4.0,2576.0,Unknown,549900.0
+Lehi,"4833 N Shady Bend Ln, Lehi, UT 84043",4.0,6.0,3090.0,Unknown,699900.0
+Lehi,"3957 W Jordan View Dr, Lehi, UT 84043",4.0,6.0,3093.0,Unknown,650000.0
+Lehi,"3147 W Davencourt Loop, Lehi, UT 84043",4.0,4.0,2003.0,Unknown,399990.0
+Lehi,"2141 W Aspen Wood Loop N, Lehi, UT 84048",5.0,4.0,4054.0,Unknown,860000.0
+Lehi,"3869 W 620 N #433, Lehi, UT 84043",4.0,5.0,3163.0,Unknown,610000.0
+Lehi,"1728 W Royal Cir N, Lehi, UT 84048",4.0,4.0,3631.0,Unknown,1099900.0
+Lehi,"1332 W 1500 N, Lehi, UT 84043",3.0,3.0,3713.0,Unknown,647500.0
+Lehi,"356 N 1400 W, Lehi, UT 84043",5.0,6.0,5116.0,Unknown,1750000.0
+Lehi,"1209 W 1800th St N, Lehi, UT 84043",2.0,5.0,2172.0,Unknown,500000.0
+Lehi,"942 S Coyote Cv, Lehi, UT 84043",3.0,5.0,2814.0,Unknown,649900.0
+Lehi,"793 S 350 E, Lehi, UT 84043",5.0,6.0,5503.0,Unknown,1665000.0
+Lehi,"459 W 2600th St N, Lehi, UT 84043",2.0,5.0,2122.0,Unknown,549000.0
+Lehi,"2462 W Stonehaven Loop S, Lehi, UT 84043",3.0,5.0,3700.0,Unknown,749999.0
+Lehi,"155 E 200th St S, Lehi, UT 84043",3.0,5.0,2028.0,Unknown,515000.0
+Lehi,"611 S 2100 W, Lehi, UT 84043",3.0,5.0,4078.0,Unknown,749900.0
+Lehi,"4415 W 2360 N, Lehi, UT 84043",3.0,3.0,3124.0,Unknown,549000.0
+Lehi,"812 S 1365 W, Lehi, UT 84043",6.0,8.0,5873.0,Unknown,1223000.0
+Lehi,"930 S 840th Cir W, Lehi, UT 84043",3.0,6.0,2766.0,Unknown,725000.0
+Lehi,"266 N Portside Ln, Saratoga Springs, UT 84045",2.0,3.0,1311.0,Unknown,365000.0
+Lehi,"3066 W Desert Lily Dr N, Lehi, UT 84043",2.0,2.0,1182.0,Unknown,379900.0
+Lehi,"202 W 1700th St N, Lehi, UT 84043",3.0,6.0,2671.0,Unknown,618500.0
+Lehi,"4344 N Peppercorn Rd, Lehi, UT 84043",4.0,6.0,3495.0,Unknown,769000.0
+Lehi,"430 N 470th St W APT 29, Lehi, UT 84043",4.0,4.0,1845.0,Unknown,399999.0
+Lehi,"398 S 730 E, Lehi, UT 84043",4.0,6.0,3508.0,Unknown,699000.0
+Lehi,"772 N Canvasback Dr #1226, Lehi, UT 84043",2.0,3.0,1352.0,Unknown,375000.0
+Lehi,"257 S 2035th St W, Lehi, UT 84043",3.0,4.0,2184.0,Unknown,574500.0
+Lehi,"1584 S Evans St, Lehi, UT 84043",4.0,6.0,4127.0,Unknown,889000.0
+Lehi,"1418 N 700th St W, Lehi, UT 84043",3.0,5.0,2904.0,Unknown,650000.0
+Lehi,"1152 E Trident Dr, Saratoga Springs, UT 84045",2.0,3.0,1315.0,Unknown,365000.0
+Lehi,"1150 N 200 W Trailer 6, Lehi, UT 84043",2.0,3.0,924.0,Unknown,88900.0
+Lehi,"3701 W 1330 N, Lehi, UT 84043",3.0,5.0,3105.0,Unknown,615000.0
+Lehi,"595 E 900th St N, Lehi, UT 84043",2.0,2.0,1448.0,Unknown,506000.0
+Lehi,"975 W 125 S, Lehi, UT 84043",4.0,5.0,5027.0,Unknown,995000.0
+Lehi,"2380 N 3370 W, Lehi, UT 84043",3.0,3.0,2631.0,Unknown,549900.0
+Lehi,"3487 W Mitchell Dr, Lehi, UT 84048",3.0,3.0,2781.0,Unknown,576000.0
+Lehi,"468 W 2200 N, Lehi, UT 84043",3.0,6.0,2439.0,Unknown,600000.0
+Lehi,"1309 N 3860 W, Lehi, UT 84043",3.0,3.0,2293.0,Unknown,475000.0
+Lehi,"4412 N Foxtrail Dr W, Lehi, UT 84043",3.0,5.0,2932.0,Unknown,635000.0
+Lehi,"$719,950+",3.0,5.0,3997.0,Unknown,719950.0
+Lehi,"1652 W 800th St S, Lehi, UT 84043",3.0,4.0,2887.0,Unknown,599000.0
+Lehi,"1964 N 4040 W, Lehi, UT 84043",4.0,5.0,2339.0,Unknown,529000.0
+Lehi,"419 S 2920th St W, Lehi, UT 84043",3.0,4.0,2903.0,Unknown,614999.0
+Lehi,"241 S River Bend Ct, Lehi, UT 84043",3.0,5.0,3363.0,Unknown,655000.0
+Lehi,"2182 W Northridge Dr N #14, Lehi, UT 84043",4.0,4.0,3005.0,Unknown,720000.0
+Lehi,"1954 W Driftwood Vw, Lehi, UT 84048",4.0,6.0,4200.0,Unknown,945000.0
+Lehi,"3640 W Safflower Dr, Lehi, UT 84043",3.0,6.0,3478.0,Unknown,829900.0
+Lehi,"586 E 1590th St S, Lehi, UT 84043",3.0,3.0,1588.0,Unknown,399000.0
+Lehi,"1794 N Buckeye Way #N203, Lehi, UT 84043",2.0,3.0,1272.0,Unknown,304999.0
+Lehi,"896 W 1625 S, Lehi, UT 84043",3.0,3.0,2121.0,Unknown,570000.0
+Lehi,"2136 W Northridge Dr, Lehi, UT 84043",3.0,4.0,3432.0,Unknown,739900.0
+Lehi,"3815 W Cold Spring Dr, Lehi, UT 84043",2.0,3.0,1454.0,Unknown,410000.0
+Lehi,"416 W 2070th St N, Lehi, UT 84043",3.0,5.0,3282.0,Unknown,759000.0
+Lehi,"2238 N 2600th St W, Lehi, UT 84043",3.0,4.0,2637.0,Unknown,585900.0
+Lehi,"62 N 1130 W, Lehi, UT 84043",3.0,4.0,4941.0,Unknown,799900.0
+Lehi,"4863 N Shady Bend Ln, Lehi, UT 84043",4.0,5.0,3064.0,Unknown,749000.0
+Lehi,"3785 W Cold Pond Ave, Lehi, UT 84043",4.0,4.0,2743.0,Unknown,599900.0
+Lehi,"1878 W Chaco Cir, Lehi, UT 84043",4.0,5.0,3970.0,Unknown,899900.0
+Lehi,"4854 N Soleggiato Cir E, Lehi, UT 84043",6.0,6.0,6319.0,Unknown,3249000.0
+Lehi,"2778 N 930 W, Lehi, UT 84043",3.0,4.0,2993.0,Unknown,639500.0
+Lehi,"1433 S White St, Lehi, UT 84043",5.0,6.0,5449.0,Unknown,1200000.0
+Lehi,"880 N Herman Dr, Lehi, UT 84043",2.0,3.0,1350.0,Unknown,375000.0
+Lehi,"3832 W Orinda Dr N #1557, Lehi, UT 84048",2.0,3.0,1350.0,Unknown,369000.0
+Lehi,"2722 N Double Eagle Dr, Lehi, UT 84043",4.0,6.0,2904.0,Unknown,649000.0
+Lehi,"5362 N Eagles View Dr, Lehi, UT 84043",5.0,6.0,5005.0,Unknown,1075000.0
+Lehi,"578 E 3375th St N, Lehi, UT 84043",4.0,4.0,3354.0,Unknown,674900.0
+Lehi,"3484 W 850 N, Lehi, UT 84043",2.0,3.0,1859.0,Unknown,419000.0
+Lehi,"2230 N 2270th St W, Lehi, UT 84043",4.0,4.0,2716.0,Unknown,625000.0
+Lehi,"5502 N Valley View Rd, Lehi, UT 84043",3.0,3.0,3932.0,Unknown,845000.0
+Lehi,"3686 W 830 N, Lehi, UT 84043",3.0,3.0,3118.0,Unknown,590000.0
+Lehi,"1034 E Jack Dr, Saratoga Springs, UT 84045",3.0,3.0,2209.0,Unknown,407750.0
+Lehi,"4428 W Glendon Dr, Lehi, UT 84043",3.0,3.0,2524.0,Unknown,510000.0
+Lehi,"4392 W Bergen Ln, Lehi, UT 84043",3.0,3.0,2675.0,Unknown,589000.0
+Lehi,"2587 N Wallace Way, Lehi, UT 84043",4.0,5.0,3215.0,Unknown,669000.0
+Lehi,"866 N Pearl Dr, Lehi, UT 84043",4.0,6.0,4584.0,Unknown,1599000.0
+Lehi,"1421 W 50 S, Lehi, UT 84043",3.0,4.0,1504.0,Unknown,510000.0
+Lehi,"534 S 1500th St W, Lehi, UT 84043",3.0,4.0,1520.0,Unknown,599900.0
+Lehi,"3815 W Safflower Dr, Lehi, UT 84043",5.0,5.0,4059.0,Unknown,887900.0
+Lehi,"160 E 400th St N, Lehi, UT 84043",4.0,5.0,2500.0,Unknown,575000.0
+Lehi,"828 W Valley View Way, Lehi, UT 84043",4.0,6.0,2995.0,Unknown,699900.0
+Lehi,"1701 W Oakridge Cir, Lehi, UT 84043",5.0,5.0,4571.0,Unknown,1300000.0
+Lehi,"2124 W 2180 N, Lehi, UT 84048",4.0,4.0,1870.0,Unknown,439000.0
+Lehi,"1371 W 950 S #7, Lehi, UT 84043",3.0,4.0,3517.0,Unknown,849900.0
+Lehi,"1918 W Woodview Dr S, Lehi, UT 84043",4.0,5.0,3366.0,Unknown,655000.0
+Lehi,"755 W 240 S, Lehi, UT 84043",3.0,5.0,3356.0,Unknown,599000.0
+Lehi,"$899,900+",3.0,4.0,4489.0,Unknown,899900.0
+Lehi,"778 W Sunrise Way, Lehi, UT 84043",3.0,5.0,3622.0,Unknown,725000.0
+Lehi,"4475 W 2600 N, Lehi, UT 84043",4.0,4.0,2514.0,Unknown,549900.0
+Lehi,"2101 W Northridge Dr, Lehi, UT 84043",5.0,5.0,3376.0,Unknown,849000.0
+Lehi,"3789 W 2500 N, Lehi, UT 84048",2.0,3.0,3284.0,Unknown,725900.0
+Lehi,"1765 1100th E, Lehi, UT 84043",,,,Unknown,399000.0
+Lehi,"3446 W Waterbury Dr, Lehi, UT 84043",4.0,4.0,2314.0,Unknown,525000.0
+Lehi,"824 W 2800 N, Lehi, UT 84043",4.0,6.0,3898.0,Unknown,839900.0
+Lehi,"3734 W Orinda Dr N, Lehi, UT 84048",2.0,3.0,1454.0,Unknown,399900.0
+Lehi,"1320 W Summer View Dr, Lehi, UT 84043",3.0,5.0,4473.0,Unknown,1299999.0
+Lehi,"68 W 1630 S, Lehi, UT 84043",4.0,5.0,5688.0,Unknown,2049900.0
+Lehi,"2159 N 2080 W, Lehi, UT 84043",4.0,5.0,2004.0,Unknown,445000.0
+Lehi,"1023 N Sawtooth Way #204, Lehi, UT 84043",2.0,3.0,1272.0,Unknown,334900.0
+Lehi,"2070 N 3930 W, Lehi, UT 84043",4.0,4.0,2402.0,Unknown,464000.0
+Lehi,"3783 W Cold Spring Dr, Lehi, UT 84043",2.0,3.0,1373.0,Unknown,395000.0
+Lehi,"1626 E Center Point Dr #1626, Lehi, UT 84043",4.0,4.0,2556.0,Unknown,799000.0
+Lehi,"1035 W Main St, Lehi, UT 84043",2.0,4.0,1617.0,Unknown,799000.0
+Lehi,"2340 N 3720 W Unit 112, Lehi, UT 84043",4.0,4.0,2332.0,Unknown,500000.0
+Lehi,"2618 N Turnberry Ct, Lehi, UT 84043",3.0,3.0,3990.0,Unknown,699900.0
+Lehi,"3869 W 950 N, Lehi, UT 84043",3.0,3.0,3584.0,Unknown,680000.0
+Lehi,"660 N 420 W, Lehi, UT 84043",2.0,4.0,2160.0,Unknown,510000.0
+Lehi,"1175 E 900th St N, Lehi, UT 84043",3.0,3.0,3244.0,Unknown,898000.0
+Lehi,"1277 S 910 W, Lehi, UT 84043",3.0,5.0,4390.0,Unknown,1049000.0
+Lehi,"1227 W 1835th St N, Lehi, UT 84043",2.0,4.0,1840.0,Unknown,510000.0
+Lehi,"4348 N Braiken Dr #109, Lehi, UT 84048",3.0,3.0,4416.0,Unknown,1069990.0
+Lehi,"5474 N Canyon Rim Rd, Lehi, UT 84043",5.0,5.0,5122.0,Unknown,1200000.0
+Lehi,"312 N 720th St E, Lehi, UT 84043",2.0,3.0,2000.0,Unknown,539000.0
+Lehi,"2568 N 3670 W, Lehi, UT 84048",2.0,3.0,3239.0,Unknown,729000.0
+Lehi,"3685 W 2500 N, Lehi, UT 84048",3.0,3.0,2389.0,Unknown,859900.0
+Lehi,"4197 N Autumn Wood Cir, Lehi, UT 84043",4.0,5.0,6045.0,Unknown,2200000.0
+Lehi,"1876 W Oakwood Cir N, Lehi, UT 84048",7.0,6.0,6393.0,Unknown,1549900.0
+Lehi,"3154 N 4200 W, Lehi, UT 84043",5.0,4.0,5998.0,Unknown,2325000.0
+Lehi,"3039 W 560th St S, Lehi, UT 84043",3.0,6.0,3282.0,Unknown,649999.0
+Lehi,"2727 W 110 N, Lehi, UT 84043",5.0,8.0,8640.0,Unknown,2199900.0
+Lehi,"882 W Spring Dew Ln N, Lehi, UT 84043",4.0,5.0,3846.0,Unknown,940000.0
+Lehi,"563 N Willow Springs Ave W, Lehi, UT 84048",2.0,3.0,1311.0,Unknown,389750.0
+Lehi,"5903 N Canyon Rim Rd #625, Lehi, UT 84048",5.0,5.0,4064.0,Unknown,1229855.0
+Lehi,"1785 E 900 N, Lehi, UT 84043",2.0,4.0,2104.0,Unknown,724000.0
+Lehi,"1760 N 340th St W, Lehi, UT 84043",3.0,6.0,2000.0,Unknown,525000.0
+Lehi,"1573 N 40th St E, Lehi, UT 84043",3.0,5.0,2976.0,Unknown,717717.0
+Lehi,"618 N Canvasback Dr W, Lehi, UT 84048",2.0,3.0,1352.0,Unknown,390000.0
+Lehi,"647 W 1330 S, Lehi, UT 84043",3.0,3.0,5914.0,Unknown,1340000.0
+Lehi,"5796 N Valley View Rd, Lehi, UT 84043",5.0,6.0,4535.0,Unknown,1030000.0
+Lehi,"1027 W Seasons View Ct, Lehi, UT 84043",5.0,7.0,5554.0,Unknown,1549000.0
+Lehi,"1897 W 2250 N, Lehi, UT 84043",2.0,3.0,2584.0,Unknown,525000.0
+Lehi,"495 W 1850th St N, Lehi, UT 84043",2.0,6.0,2080.0,Unknown,505000.0
+Lehi,"948 W Mountain Hollow Way N #335, Lehi, UT 84048",3.0,3.0,2227.0,Unknown,513250.0
+Lehi,"52 W 1630 S, Lehi, UT 84043",4.0,4.0,4836.0,Unknown,1849900.0
+Lehi,"4521 N Solstice Dr #305, Lehi, UT 84043",8.0,6.0,5889.0,Unknown,2300000.0
+Lehi,"960 W Mountain Hollow Way #333, Lehi, UT 84048",3.0,3.0,2227.0,Unknown,528250.0
+Lehi,"918 W Mountain Hollow Way #340, Lehi, UT 84048",3.0,3.0,2227.0,Unknown,525250.0
+Lehi,"441 S 1915 W, Lehi, UT 84043",3.0,4.0,1583.0,Unknown,519900.0
+Lehi,"3635 W 1500 N #302, Lehi, UT 84043",2.0,3.0,1349.0,Unknown,349900.0
+Lehi,"1824 N 3530 W, Lehi, UT 84048",2.0,2.0,1255.0,Unknown,415900.0
+Lehi,"4235 W 2060 N, Lehi, UT 84043",3.0,3.0,2280.0,Unknown,459000.0
+Lehi,"3835 W Cold Pond Ave, Lehi, UT 84043",3.0,3.0,2945.0,Unknown,569999.0
+Lehi,"3288 W 2450 N, Lehi, UT 84043",4.0,7.0,4243.0,Unknown,899000.0
+Lehi,"1188 E Dogwatch Dr, Saratoga Springs, UT 84045",2.0,3.0,1311.0,Unknown,375000.0
+Lehi,"5872 N Valley View Rd W, Lehi, UT 84048",5.0,6.0,4246.0,Unknown,1099000.0
+Lehi,"3779 W 1530 N #Jj202, Lehi, UT 84043",2.0,3.0,1233.0,Unknown,320000.0
+Lehi,"1052 E Regatta Ln, Saratoga Springs, UT 84045",3.0,3.0,2207.0,Unknown,399999.0
+Lehi,"2005 N 4260 W, Lehi, UT 84043",4.0,4.0,2296.0,Unknown,549000.0
+Lehi,"1529 W Westbury Way #K, Lehi, UT 84043",2.0,3.0,1255.0,Unknown,315000.0
+Lehi,"5381 N Eagles View Dr, Lehi, UT 84043",5.0,7.0,8495.0,Unknown,3950000.0
+Lehi,"1932 W 1340 N, Lehi, UT 84043",3.0,4.0,2648.0,Unknown,875000.0
+Lehi,"258 E Topspin Way, Lehi, UT 84043",4.0,3.0,2207.0,Unknown,494900.0
+Lehi,"4578 N Solstice Dr #332, Lehi, UT 84043",3.0,5.0,3858.0,Unknown,1130000.0
+Lehi,"1022 W Shadow Brook Ln, Lehi, UT 84043",3.0,3.0,2232.0,Unknown,500000.0
+Lehi,"3109 N 325 W, Lehi, UT 84043",3.0,3.0,2630.0,Unknown,669900.0
+Lehi,"2273 W 1300 S, Lehi, UT 84043",4.0,5.0,5051.0,Unknown,1499999.0
+Lehi,"556 N 1440th St E, Lehi, UT 84043",4.0,6.0,6000.0,Unknown,1199000.0
+Lehi,"431 N Northshore Dr, Saratoga Springs, UT 84045",2.0,3.0,1352.0,Unknown,369900.0
+Lehi,"344 N 1100th St E #G-1, Lehi, UT 84043",2.0,2.0,1640.0,Unknown,515000.0
+Lehi,"1610 E Center Pointe Dr, American Fork, UT 84003",4.0,4.0,2552.0,Unknown,829000.0
+Lehi,"5885 N Canyon Rim Rd #624, Lehi, UT 84048",4.0,5.0,4680.0,Unknown,1299500.0
+Lehi,"1997 N 3410 W #201, Lehi, UT 84048",2.0,3.0,1336.0,Unknown,338000.0
+Lehi,"2196 W Main St #B301, Lehi, UT 84043",2.0,3.0,1265.0,Unknown,332500.0
+Lehi,"5902 N Canyon Rim Rd #620, Lehi, UT 84048",4.0,4.0,3826.0,Unknown,1098900.0
+Lehi,"930 W Mountain Hollow Way #338, Lehi, UT 84048",3.0,3.0,2227.0,Unknown,516750.0
+Lehi,"1057 E Dory Boat Rd, Saratoga Springs, UT 84045",3.0,3.0,2207.0,Unknown,419000.0
+Lehi,"524 N 900th St E, Lehi, UT 84043",2.0,4.0,1560.0,Unknown,589999.0
+Lehi,"3961 W 950 N #457, Lehi, UT 84043",3.0,4.0,2863.0,Unknown,651900.0
+Lehi,"890 N Whipple Dr, Lehi, UT 84043",3.0,4.0,5507.0,Unknown,1399999.0
+Lehi,"210 S Tamarak Cir W, Lehi, UT 84043",3.0,3.0,1718.0,Unknown,399000.0
+Lehi,"532 N Winding River Ave, Lehi, UT 84043",2.0,3.0,1432.0,Unknown,409000.0
+Lehi,"936 W Mountain Hollow Way #337, Lehi, UT 84048",3.0,3.0,2227.0,Unknown,516750.0
+Lehi,"1073 N Titan Dr, Lehi, UT 84043",5.0,8.0,7785.0,Unknown,2149901.0
+Lehi,"1563 W Westbury Way N #E, Lehi, UT 84043",2.0,3.0,1255.0,Unknown,309900.0
+Lehi,"1667 W 900 S #S, Lehi, UT 84043",3.0,3.0,2356.0,Unknown,595000.0
+Lehi,"1828 N 3600 W, Lehi, UT 84048",4.0,3.0,1715.0,Unknown,448800.0
+Lehi,"4277 W Dixon Way, Lehi, UT 84043",3.0,3.0,2306.0,Unknown,449000.0
+Lehi,"2239 W 1180th St N, Lehi, UT 84043",4.0,4.0,2902.0,Unknown,724990.0
+Lehi,"3733 W Cold Spring Dr, Lehi, UT 84043",2.0,3.0,1454.0,Unknown,399000.0
+Lehi,"4344 W Bromwell Ct, Lehi, UT 84043",4.0,3.0,2306.0,Unknown,469900.0
+Lehi,"1063 E Dory Boat Rd, Saratoga Springs, UT 84045",3.0,3.0,2207.0,Unknown,429000.0
+Lehi,"3975 W 2800 N, Lehi, UT 84043",3.0,3.0,1572.0,Unknown,514900.0
+Lehi,"4044 W 1650 N, Lehi, UT 84048",3.0,3.0,1564.0,Unknown,495000.0
+Lehi,"3758 W 1440 N #E202, Lehi, UT 84043",2.0,4.0,1349.0,Unknown,350000.0
+Lehi,"4357 W 2360 N, Lehi, UT 84043",4.0,3.0,3108.0,Unknown,618800.0
+Lehi,"838 N 3540 W #1510, Lehi, UT 84043",3.0,3.0,2187.0,Unknown,447000.0
+Lehi,"3984 W 1850 N #102, Lehi, UT 84048",2.0,3.0,1272.0,Unknown,360000.0
+Lehi,"3982 W 950 N Unit 459, Lehi, UT 84043",3.0,4.0,3531.0,Unknown,702900.0
+Lehi,"3913 W 950 N #453, Lehi, UT 84048",3.0,4.0,2863.0,Unknown,657900.0
+Lehi,"1457 N Whisper Hollow Cir #105, Lehi, UT 84043",5.0,5.0,5164.0,Unknown,1550000.0
+Lehi,"3143 N Westbury Way W #V3, Lehi, UT 84043",2.0,2.0,1284.0,Unknown,370000.0
+Lehi,"1035 N 260th St E, Lehi, UT 84043",4.0,5.0,3410.0,Unknown,950000.0
+Lehi,"2201 W 1300 S, Lehi, UT 84043",4.0,5.0,4541.0,Unknown,1025000.0
+Lehi,"5902 N Canyon Rim Rd #620, Lehi, UT 84043",4.0,4.0,3826.0,Unknown,1099800.0
+Lehi,"4076 W 1530 N Unit 203, Lehi, UT 84043",2.0,3.0,1233.0,Unknown,334900.0
+Lehi,"$734,950+",3.0,5.0,4146.0,Unknown,734950.0
+Lehi,"1424 N 3830 W #C101, Lehi, UT 84043",2.0,3.0,1233.0,Unknown,359900.0
+Lehi,"207 W 500 S, Lehi, UT 84043",,,,Unknown,330000.0
+Lehi,"157 N Husker Ln #16, Saratoga Springs, UT 84045",4.0,6.0,5722.0,Unknown,1150000.0
+Lehi,"1907 N 2280 West St, Lehi, UT 84043",4.0,4.0,2903.0,Unknown,724990.0
+Lehi,"3796 N Meadow Springs Ln, Lehi, UT 84043",4.0,7.0,4334.0,Unknown,809900.0
+Lehi,"3695 W 1850 N #T102, Lehi, UT 84043",2.0,3.0,1285.0,Unknown,365000.0
+Lehi,"1060 N Canvasback Dr #405, Lehi, UT 84043",3.0,4.0,2863.0,Unknown,654900.0
+Lehi,"2606 N Heston Park W, Lehi, UT 84048",4.0,4.0,2553.0,Unknown,586900.0
+Lehi,"$726,950+",3.0,4.0,4002.0,Unknown,726950.0
+Lehi,"4578 N Solstice Dr, Lehi, UT 84043",3.0,5.0,3858.0,Unknown,1130000.0
+Lehi,"1441 W Westbury Way Building 2, Lehi, UT 84043",2.0,3.0,1250.0,Unknown,309900.0
+Lehi,"2526 N 3670 W, Lehi, UT 84048",2.0,3.0,3239.0,Unknown,735000.0
+Lehi,"$782,950+",3.0,4.0,3555.0,Unknown,782950.0
+Lehi,"3703 W 2550 N, Lehi, UT 84048",3.0,4.0,4026.0,Unknown,818700.0
+Lehi,"4521 N Solstice Dr, Lehi, UT 84043",8.0,6.0,5889.0,Unknown,2300000.0
+Lehi,"2391 N Alesund Way, Lehi, UT 84043",4.0,3.0,3089.0,Unknown,610000.0
+Lehi,"986 W Vista Ridge Dr N, Lehi, UT 84043",4.0,3.0,2277.0,Unknown,509995.0
+Lehi,"213 S Tamarak Cir, Lehi, UT 84043",2.0,3.0,1788.0,Unknown,419900.0
+Lehi,"3983 W 2800 N, Lehi, UT 84043",3.0,3.0,1591.0,Unknown,523100.0
+Lehi,"5948 N Canyon Rim Rd #617, Lehi, UT 84048",4.0,4.0,3507.0,Unknown,1116400.0
+Lehi,"3895 W 2720 N, Lehi, UT 84048",3.0,3.0,2628.0,Unknown,647900.0
+Lehi,"$598,900+",2.0,3.0,3348.0,Unknown,598900.0
+Lehi,"1127 W 2980 N, Lehi, UT 84043",4.0,4.0,3508.0,Unknown,1039900.0
+Lehi,"1184 W 2900 N, Lehi, UT 84043",4.0,4.0,4353.0,Unknown,1099900.0
+Lehi,"1348 N 3830 W Unit 304, Lehi, UT 84043",2.0,3.0,1272.0,Unknown,349900.0
+Lehi,"1453 N 3860 W #108, Lehi, UT 84043",4.0,4.0,2310.0,Unknown,498900.0
+Lehi,"5885 N Canyon Rim Rd #624, Lehi, UT 84043",4.0,5.0,4680.0,Unknown,1299000.0
+Lehi,"1032 N 3620 W #206, Lehi, UT 84043",3.0,4.0,2863.0,Unknown,650900.0
+Lehi,"3592 W Cornfield Dr, Lehi, UT 84043",3.0,4.0,2287.0,Unknown,485000.0
+Lehi,"3587 W Grassland Dr, Lehi, UT 84043",3.0,3.0,2235.0,Unknown,448000.0
+Lehi,"3871 W 2720 N, Lehi, UT 84043",3.0,3.0,2863.0,Unknown,624900.0
+Lehi,"388 N Regatta Ln, Saratoga Springs, UT 84045",2.0,3.0,1399.0,Unknown,385000.0
+Lehi,"3182 N 980 W, Lehi, UT 84043",5.0,5.0,3304.0,Unknown,769900.0
+Lehi,"174 N Mia Cv #17, Saratoga Springs, UT 84043",4.0,6.0,3841.0,Unknown,899150.0
+Lehi,"$739,950+",3.0,4.0,4266.0,Unknown,739950.0
+Lehi,"1997 N 3410 W #T302, Lehi, UT 84043",2.0,3.0,1349.0,Unknown,347500.0
+Lehi,"2794 N Twin Flower Way, Lehi, UT 84043",3.0,3.0,2547.0,Unknown,639900.0
+Lehi,"3722 W 1440 N #302, Lehi, UT 84048",2.0,3.0,1350.0,Unknown,350000.0
+Lehi,"4402 W Bergen Ln, Lehi, UT 84043",3.0,3.0,3040.0,Unknown,612000.0
+Lehi,"64 E 1350 S Unit 4, Lehi, UT 84043",2.0,2.0,1629.0,Unknown,519990.0
+Lehi,"3812 W 970 N #342, Lehi, UT 84043",4.0,4.0,2436.0,Unknown,524900.0
+Lehi,"2019 N 3930 W, Lehi, UT 84043",3.0,3.0,2402.0,Unknown,458000.0
+Lehi,"951 W Shadow Brook Ln, Lehi, UT 84043",4.0,4.0,2282.0,Unknown,519000.0
+Lehi,"2047 N 3830 W, Lehi, UT 84043",3.0,3.0,2310.0,Unknown,490000.0
+Lehi,"3325 W 1830 N #H303, Lehi, UT 84043",2.0,3.0,1272.0,Unknown,349900.0
+Lehi,"$636,900+",3.0,3.0,2250.0,Unknown,636900.0
+Lehi,"1114 E Yard Row, Saratoga Springs, UT 84045",3.0,4.0,2054.0,Unknown,438900.0
+Lehi,"180 S Tamarak Cir, Lehi, UT 84043",2.0,3.0,1717.0,Unknown,399900.0
+Lehi,"$715,950+",3.0,4.0,2700.0,Unknown,715950.0
+Lehi,"977 E Seaside St #1896, Saratoga Springs, UT 84045",3.0,4.0,2019.0,Unknown,440000.0
+Lehi,"1078 E Dory Boat Rd #1597, Saratoga Springs, UT 84045",4.0,4.0,2187.0,Unknown,440000.0
+Lehi,"$643,990+",3.0,4.0,2450.0,Unknown,643990.0
+Lehi,"1965 N 3410 W #S302, Lehi, UT 84043",2.0,3.0,1336.0,Unknown,349999.0
+Lehi,"1907 N 2280 W, Lehi, UT 84043",4.0,4.0,2903.0,Unknown,724940.0
+Lehi,"1634 E Center Pointe Dr #1634, Lehi, UT 84043",4.0,4.0,2552.0,Unknown,779000.0
+Lehi,"3948 W 930 N #502, Lehi, UT 84048",4.0,5.0,3623.0,Unknown,779900.0
+Lehi,"4248 W 2350 N, Lehi, UT 84048",3.0,3.0,1925.0,Unknown,575900.0
+Lehi,"$631,900+",4.0,5.0,4493.0,Unknown,631900.0
+Lehi,"$529,500+",3.0,3.0,1515.0,Unknown,529500.0
+Lehi,"$514,900+",3.0,3.0,1572.0,Unknown,514900.0
+Lehi,"1195 W 2980 N, Lehi, UT 84043",4.0,6.0,4455.0,Unknown,1039000.0
+Lehi,"$523,100+",3.0,3.0,1591.0,Unknown,523100.0
+Lehi,"974 W Vista Dr, Lehi, UT 84043",4.0,4.0,2283.0,Unknown,519000.0
+Lehi,"3473 W Hardman Way, Lehi, UT 84043",3.0,3.0,1756.0,Unknown,457900.0
+Lehi,"2772 N 3930 W, Lehi, UT 84043",3.0,3.0,1515.0,Unknown,529500.0
+Lehi,"1052 N Canvasback Dr #406, Lehi, UT 84048",3.0,3.0,3584.0,Unknown,704900.0
+Lehi,"1871 N 2280 West St, Lehi, UT 84043",3.0,4.0,2450.0,Unknown,674990.0
+Lehi,"4210 W 1850 N #I-202, Lehi, UT 84048",2.0,3.0,1233.0,Unknown,347000.0
+Lehi,"965 N 4020 W #462, Lehi, UT 84048",3.0,4.0,3438.0,Unknown,686900.0
+Lehi,"1866 N 3600 W, Lehi, UT 84048",2.0,2.0,1065.0,Unknown,416500.0
+Lehi,"3895 W 2720 N, Lehi, UT 84043",3.0,3.0,2250.0,Unknown,647900.0
+Lehi,"2964 W 1500 N, Lehi, UT 84043",,,,Unknown,595000.0
+Lehi,"$818,700+",3.0,4.0,2443.0,Unknown,818700.0
+Lehi,"4252 W Bergen Ln, Lehi, UT 84048",3.0,3.0,2036.0,Unknown,566480.0
+Lehi,"661 S 1600 W, Lehi, UT 84043",5.0,7.0,5188.0,Unknown,1650000.0
+Lehi,"3746 W 2500 N, Lehi, UT 84048",3.0,3.0,3312.0,Unknown,798700.0
+Lehi,"LOT 267 1029th N #3620-W, Lehi, UT 84043",3.0,3.0,3584.0,Unknown,682900.0
+Lehi,"$839,900+",3.0,3.0,3507.0,Unknown,839900.0
+Lehi,"1194 W 2900 N, Lehi, UT 84043",4.0,5.0,4382.0,Unknown,1099900.0
+Lehi,"2783 N 3930 W, Lehi, UT 84043",3.0,3.0,2250.0,Unknown,636900.0
+Lehi,"$665,700+",3.0,3.0,2547.0,Unknown,665700.0
+Lehi,"3959 W 930 N #530, Lehi, UT 84048",3.0,3.0,3434.0,Unknown,709900.0
+Lehi,"895 N 4020 W #513, Lehi, UT 84048",3.0,4.0,3178.0,Unknown,696900.0
+Lehi,"431 N Mooring Ln, Saratoga Springs, UT 84045",3.0,3.0,2205.0,Unknown,436900.0
+Lehi,"1866 N 3600 W, Lehi, UT 84043",3.0,2.0,1715.0,Unknown,416500.0
+Lehi,"1083 E Waterway Ln, Saratoga Springs, UT 84045",3.0,4.0,2019.0,Unknown,454900.0
+Lehi,"4256 W 2350 N, Lehi, UT 84048",3.0,3.0,1882.0,Unknown,556900.0
+Lehi,"$854,900+",3.0,3.0,3826.0,Unknown,854900.0
+Lehi,"1192 W Reggio Cir N, Lehi, UT 84048",,,,Unknown,449000.0
+Lehi,"LOT 205 1044th N #3620-W, Lehi, UT 84043",3.0,3.0,3623.0,Unknown,701900.0
+Lehi,"1883 N 2280 W, Lehi, UT 84043",3.0,3.0,2021.0,Unknown,624990.0
+Lehi,"3000 N Sweetwater, Lehi, UT 84043",,,,Unknown,1800000.0
+Lehi,"3637 W 1480 N #I302, Lehi, UT 84043",2.0,3.0,1349.0,Unknown,354900.0
+Lehi,"2249 W 1840 N, Lehi, UT 84043",3.0,3.0,1919.0,Unknown,599990.0
+Lehi,"238 N Husker Ln, Saratoga Springs, UT 84043",,,,Unknown,380000.0
+Lehi,"1824 N 3530 W, Lehi, UT 84043",3.0,2.0,1715.0,Unknown,415900.0
+Lehi,"$859,900+",3.0,3.0,3812.0,Unknown,859900.0
+Lehi,"$730,900+",3.0,4.0,4650.0,Unknown,730900.0
+Lehi,"$556,900+",3.0,3.0,1882.0,Unknown,556900.0
+Lehi,"2980 W Windscape Dr, Lehi, UT 84048",3.0,3.0,2677.0,Unknown,599900.0
+Lehi,"$894,900+",3.0,4.0,4680.0,Unknown,894900.0
+Lehi,"$777,900+",3.0,4.0,5021.0,Unknown,777900.0
+Lehi,"931 N 4020 W #510, Lehi, UT 84048",3.0,3.0,3810.0,Unknown,752900.0
+Lehi,"4004 N Aspen Way, Lehi, UT 84048",3.0,3.0,2282.0,Unknown,519000.0
+Lehi,"$889,900+",3.0,4.0,4654.0,Unknown,889900.0
+Lehi,"953 N 4020 W #464, Lehi, UT 84048",3.0,3.0,2863.0,Unknown,662900.0
+Lehi,"4244 W Waterbury Dr, Lehi, UT 84048",3.0,3.0,1882.0,Unknown,577400.0
+Lehi,"$725,900+",2.0,3.0,1574.0,Unknown,725900.0
+Lehi,"$415,900+",2.0,2.0,1065.0,Unknown,415900.0
+Lehi,"7944 N 9550th St W, Lehi, UT 84043",,,,Unknown,3500000.0
+Lehi,"2998 W Windscape Dr, Lehi, UT 84048",3.0,3.0,2626.0,Unknown,599900.0
+Lehi,"$566,480+",3.0,3.0,2036.0,Unknown,566480.0
+Lehi,"959 N 4020 W #463, Lehi, UT 84048",3.0,3.0,3434.0,Unknown,707900.0
+Lehi,"2992 W Windscape Dr, Lehi, UT 84048",3.0,3.0,2626.0,Unknown,584900.0
+Lehi,"$575,900+",3.0,3.0,1925.0,Unknown,575900.0
+Lehi,"$844,900+",3.0,3.0,3506.0,Unknown,844900.0
+Lehi,"2986 W Windscape Dr, Lehi, UT 84048",3.0,3.0,2609.0,Unknown,584900.0
+Lehi,"$798,700+",3.0,3.0,2175.0,Unknown,798700.0
+Lehi,"941 N 4020 W #466, Lehi, UT 84048",3.0,4.0,3531.0,Unknown,707900.0
+Lehi,"$683,990+",4.0,4.0,2903.0,Unknown,683990.0
+Lehi,"1871 N 2280 W, Lehi, UT 84043",3.0,4.0,2450.0,Unknown,674990.0
+Lehi,"2775 N 3930 W, Lehi, UT 84043",3.0,3.0,2547.0,Unknown,665700.0
+Lehi,"404 N Regatta Ln, Saratoga Springs, UT 84045",2.0,3.0,1311.0,Unknown,410000.0
+Lehi,"$639,900+",3.0,3.0,2250.0,Unknown,639900.0
+Lehi,"$829,900+",3.0,3.0,3631.0,Unknown,829900.0
+Lehi,"$649,900+",3.0,4.0,3450.0,Unknown,649900.0
+Lehi,"$722,900+",3.0,4.0,4562.0,Unknown,722900.0
+Lehi,"947 N 4020 W #465, Lehi, UT 84048",3.0,3.0,3623.0,Unknown,692900.0
+Lehi,"$670,900+",3.0,4.0,3644.0,Unknown,670900.0
+Lehi,"$608,990+",3.0,3.0,1917.0,Unknown,608990.0
+Lehi,"913 N 4020 W #512, Lehi, UT 84048",3.0,3.0,3584.0,Unknown,705900.0
+Lehi,"550 S Center St W, Lehi, UT 84043",,,,Unknown,995000.0
+Lehi,"$612,900+",3.0,4.0,2879.0,Unknown,612900.0
+Lehi,"1883 N 2280 West St, Lehi, UT 84043",3.0,3.0,2021.0,Unknown,624990.0
+Lehi,"1997 N 3410 W #T303, Lehi, UT 84043",2.0,3.0,1247.0,Unknown,349000.0
+Lehi,"925 N 4020 W #511, Lehi, UT 84048",3.0,4.0,2863.0,Unknown,662900.0
+Lehi,"3960 W 930 N #503, Lehi, UT 84048",3.0,4.0,2863.0,Unknown,652900.0
+Lehi,"$747,900+",3.0,4.0,4842.0,Unknown,747900.0
+Lehi,"$644,900+",3.0,4.0,3438.0,Unknown,644900.0
+Lehi,"LOT 402 N Canvasback Dr #1084, Lehi, UT 84043",3.0,3.0,3584.0,Unknown,689900.0
+Lehi,"$655,900+",3.0,4.0,3379.0,Unknown,655900.0
+Lehi,"1405 N Whisper Hollow Cir, Lehi, UT 84043",,,,Unknown,559000.0
+Lehi,"LOT 206 1032nd N #3620-W, Lehi, UT 84043",3.0,4.0,2863.0,Unknown,647900.0
+Lehi,"LOT 405 N Canvasback Dr #1032, Lehi, UT 84043",3.0,4.0,2863.0,Unknown,651900.0
+Lehi,"$658,900+",3.0,3.0,3434.0,Unknown,658900.0
+Lehi,"$686,900+",3.0,3.0,3810.0,Unknown,686900.0
+Lehi,"LOT 273 1099th N #3620-W, Lehi, UT 84043",3.0,4.0,3438.0,Unknown,681900.0
+Lehi,"LOT 442 3983rd W #1000-N, Lehi, UT 84043",3.0,4.0,2863.0,Unknown,637900.0
+Lehi,"389 N Northshore Dr #1649, Saratoga Springs, UT 84045",2.0,3.0,1399.0,Unknown,448900.0
+Lehi,"LOT 260 1026th N #3685-W, Lehi, UT 84043",3.0,3.0,3623.0,Unknown,699900.0
+Lehi,"$618,990+",3.0,3.0,2021.0,Unknown,618990.0
+Lehi,"$660,900+",3.0,3.0,3623.0,Unknown,660900.0
+Lehi,"$662,900+",3.0,3.0,3584.0,Unknown,662900.0
+Lehi,"$584,900+",3.0,3.0,2626.0,Unknown,584900.0
+Lehi,"LOT 401 N Canvasback Dr #1092, Lehi, UT 84043",3.0,4.0,2863.0,Unknown,655900.0
+Lehi,"LOT 447 3958th W #950-N, Lehi, UT 84043",3.0,4.0,2863.0,Unknown,650900.0
+Lehi,"LOT 439 N Canvasback Dr #1092, Lehi, UT 84043",3.0,4.0,2863.0,Unknown,655900.0
+Lehi,"1057 W Seasons View Ct, Lehi, UT 84043",,,9148.0,Unknown,378000.0
+Lehi,"1457 N Whisper Hollow Cir, Lehi, UT 84043",,,,Unknown,512000.0
+Lehi,"806 N Somerset Cir, Lehi, UT 84043",,,,Unknown,442000.0
+Lehi,"1604 W Box Wood Dr, Lehi, UT 84043",,,,Unknown,521000.0
+Lehi,"3112 N Park Place St, Lehi, UT 84043",3.0,3.0,2886.0,Unknown,954.0
+Lehi,"3396 W 850 N, Lehi, UT 84043",2.0,3.0,1454.0,Unknown,414500.0
+Lehi,"3956 W 1850 N Unit 202, Lehi, UT 84043",2.0,3.0,1285.0,Unknown,335.0
+Lehi,$--,,,,Unknown,
+Lehi,"202 S 2035 W, Lehi, UT 84043",3.0,4.0,2699.0,Unknown,589999.0
+Lehi,"361 W 1560th St N, Lehi, UT 84043",3.0,6.0,3126.0,Unknown,674995.0
+Draper,"1712 E Somerset Ridge Dr S, Draper, UT 84020",4.0,6.0,4502.0,Unknown,1595000.0
+Draper,"653 E Vandalay Ln, Draper, UT 84020",3.0,5.0,4350.0,Unknown,1190000.0
+Draper,"12493 Deer Canyon Ln, Draper, UT 84020",4.0,5.0,5739.0,Unknown,1999999.0
+Draper,"459 E Braidhill Dr, Draper, UT 84020",4.0,3.0,1950.0,Unknown,439900.0
+Draper,"14249 S Canyon Vine Cv, Draper, UT 84020",9.0,9.0,19442.0,Unknown,6500000.0
+Draper,"513 E Southfork Dr, Draper, UT 84020",7.0,7.0,7890.0,Unknown,2325000.0
+Draper,"1733 E Crimson Oak Dr, Draper, UT 84020",5.0,6.0,5356.0,Unknown,1495000.0
+Draper,"11870 S Cottage View Ln E, Draper, UT 84020",4.0,4.0,3386.0,Unknown,700000.0
+Draper,"316 Azure Cir, Draper, UT 84020",4.0,6.0,4841.0,Unknown,1056000.0
+Draper,"966 E Deer Arch Ln S, Draper, UT 84020",4.0,4.0,2356.0,Unknown,725000.0
+Draper,"439 E Stokes Ave, Draper, UT 84020",4.0,6.0,5294.0,Unknown,1275000.0
+Draper,"1548 E June Cir, Draper, UT 84020",3.0,6.0,5144.0,Unknown,1840000.0
+Draper,"252 E Cranberry Hill Dr, Draper, UT 84020",4.0,6.0,3692.0,Unknown,950000.0
+Draper,"14728 S Canyon Pointe Rd, Draper, UT 84020",4.0,5.0,3447.0,Unknown,860000.0
+Draper,"11833 S Preamble Rd, Draper, UT 84020",3.0,5.0,2252.0,Unknown,565000.0
+Draper,"2007 E Fielding Ln, Draper, UT 84020",4.0,4.0,2934.0,Unknown,689000.0
+Draper,"1615 E Pioneer Rd, Draper, UT 84020",2.0,4.0,2406.0,Unknown,599900.0
+Draper,"1870 Oak Bend Dr, Draper, UT 84020",4.0,4.0,1972.0,Unknown,575000.0
+Draper,"13307 S 1300 E, Draper, UT 84020",2.0,2.0,1509.0,Unknown,529999.0
+Draper,"264 W 13165 S, Draper, UT 84020",2.0,3.0,1780.0,Unknown,530000.0
+Draper,"2184 E Eagle Crest Dr, Draper, UT 84020",4.0,6.0,5875.0,Unknown,1500000.0
+Draper,"558 E Rockwell Vis, Draper, UT 84020",3.0,4.0,3275.0,Unknown,1025000.0
+Draper,"13176 Day Ct, Draper, UT 84020",3.0,6.0,3515.0,Unknown,895000.0
+Draper,"14382 S Debrian Way, Draper, UT 84020",4.0,5.0,2939.0,Unknown,699900.0
+Draper,"174 E Rockey Park Ln #34, Draper, UT 84020",3.0,3.0,1427.0,Unknown,419000.0
+Draper,"15139 S Auburn Ridge Ln, Draper, UT 84020",3.0,4.0,3152.0,Unknown,664000.0
+Draper,"327 E 12600 S, Draper, UT 84020",3.0,4.0,1597.0,Unknown,660000.0
+Draper,"1285 E Manfield Way, Draper, UT 84020",4.0,5.0,4000.0,Unknown,1150000.0
+Draper,"394 E Brewster Dr, Draper, UT 84020",4.0,5.0,3270.0,Unknown,819500.0
+Draper,"14795 S Chandlerpoint Way, Draper, UT 84020",3.0,2.0,1198.0,Unknown,399900.0
+Draper,"13952 S Rockwell View Ln, Draper, UT 84020",4.0,4.0,2914.0,Unknown,760000.0
+Draper,"13181 S Cougar Ridge Rd, Draper, UT 84020",4.0,6.0,4036.0,Unknown,1150000.0
+Draper,"14301 S Elsbrook Cir, Draper, UT 84020",3.0,5.0,2849.0,Unknown,700000.0
+Draper,"483 E Crystal Spring Dr, Draper, UT 84020",5.0,6.0,4035.0,Unknown,1100000.0
+Draper,"11871 S Blue Heron Dr E, Draper, UT 84020",3.0,4.0,2868.0,Unknown,749000.0
+Draper,"$1,534,830+",3.0,3.0,6200.0,Unknown,1534830.0
+Draper,"15008 S Springtime Rd, Draper, UT 84020",4.0,6.0,4824.0,Unknown,1300000.0
+Draper,"2373 E Bear Hills Cir, Draper, UT 84020",5.0,4.0,6228.0,Unknown,2650000.0
+Draper,"78 E Golden Privet Dr, Draper, UT 84020",3.0,3.0,1996.0,Unknown,543500.0
+Draper,"14225 S Adobe School Dr, Draper, UT 84020",4.0,6.0,3072.0,Unknown,799000.0
+Draper,"2016 E Graystone Ln S, Draper, UT 84020",4.0,5.0,4665.0,Unknown,1199900.0
+Draper,"11738 S Nigel Peak Ln, Draper, UT 84020",3.0,3.0,2581.0,Unknown,519900.0
+Draper,"514 E 12600 S, Draper, UT 84020",3.0,6.0,3706.0,Unknown,915000.0
+Draper,"2208 E Snow Blossom Way, Draper, UT 84020",3.0,5.0,4349.0,Unknown,1175000.0
+Draper,"13216 S Telemark Ln, Draper, UT 84020",9.0,6.0,7408.0,Unknown,3950000.0
+Draper,"2466 E Lone Hill Dr, Draper, UT 84020",5.0,6.0,4131.0,Unknown,1158000.0
+Draper,"14082 S Pepi Band Rd, Draper, UT 84020",2.0,3.0,1760.0,Unknown,449999.0
+Draper,"13545 Villa Rosa Way, Draper, UT 84020",3.0,4.0,1896.0,Unknown,435000.0
+Draper,"636 E Vandalay Ln S, Draper, UT 84020",4.0,5.0,4831.0,Unknown,1449000.0
+Draper,"314 E Brown Farm Ln, Draper, UT 84020",4.0,5.0,4095.0,Unknown,1189000.0
+Draper,"1468 E Trail Crest Ct, Draper, UT 84020",6.0,6.0,8123.0,Unknown,5000000.0
+Draper,"14133 S Spyglass Hill Dr, Draper, UT 84020",4.0,4.0,4113.0,Unknown,1010000.0
+Draper,"1873 E Oak Bend Dr, Draper, UT 84020",3.0,5.0,3564.0,Unknown,850000.0
+Draper,"15165 S Silkwood Ct, Draper, UT 84020",4.0,6.0,3715.0,Unknown,785000.0
+Draper,"988 E Blue Heron Cir, Draper, UT 84020",4.0,4.0,2343.0,Unknown,669999.0
+Draper,"13554 Bella Monte Dr, Draper, UT 84020",3.0,3.0,1815.0,Unknown,425000.0
+Draper,"13216 S Telemark Ln E, Draper, UT 84020",9.0,6.0,7403.0,Unknown,3950000.0
+Draper,"12231 S Ryder Ct, Draper, UT 84020",3.0,3.0,2220.0,Unknown,499000.0
+Draper,"11437 S Engelmann Dr, Draper, UT 84020",3.0,3.0,2684.0,Unknown,689900.0
+Draper,"2189 E Fair Winns Ln, Draper, UT 84020",3.0,4.0,4400.0,Unknown,1195000.0
+Draper,"552 Sunset Crest Way, Draper, UT 84020",4.0,8.0,4765.0,Unknown,1195000.0
+Draper,"12056 S Cortina Crest Dr, Draper, UT 84020",7.0,5.0,7206.0,Unknown,2990000.0
+Draper,"2087 E Autumn Fields Ln, Draper, UT 84020",3.0,4.0,4564.0,Unknown,970000.0
+Draper,"11743 S 700 E, Draper, UT 84020",2.0,4.0,2212.0,Unknown,1250000.0
+Draper,"12298 S Graystone Ct E, Draper, UT 84020",4.0,6.0,4350.0,Unknown,1225000.0
+Draper,"13456 S Aintree Ave, Draper, UT 84020",5.0,5.0,6493.0,Unknown,2250000.0
+Draper,"14906 Treseder St, Draper, UT 84020",3.0,2.0,1752.0,Unknown,435000.0
+Draper,"11730 S Shadow View Ln, Draper, UT 84020",4.0,4.0,2309.0,Unknown,539990.0
+Draper,"724 W Maple Drift Ln, Draper, UT 84020",5.0,5.0,6071.0,Unknown,1490000.0
+Draper,"14596 S Sunset Dunes Way #236, Draper, UT 84020",3.0,5.0,4172.0,Unknown,949900.0
+Draper,"14732 S Snow Blossom Way, Draper, UT 84020",4.0,6.0,3742.0,Unknown,925000.0
+Draper,"1777 E Somerset Ridge Dr S, Draper, UT 84020",6.0,6.0,7252.0,Unknown,2800000.0
+Draper,"11617 S Wildrye Field Way, Draper, UT 84020",4.0,5.0,4474.0,Unknown,1499900.0
+Draper,"727 W 12260 S, Draper, UT 84020",4.0,4.0,2316.0,Unknown,545000.0
+Draper,"507 W Windmill Gate Cv, Draper, UT 84020",5.0,6.0,6132.0,Unknown,1725000.0
+Draper,"4280 N Buckstone Way #1360, Lehi, UT 84048",3.0,4.0,2248.0,Unknown,554990.0
+Draper,"14599 S Chaumont Ct, Draper, UT 84020",4.0,4.0,3055.0,Unknown,775000.0
+Draper,"14032 Canyon Vista Ln, Draper, UT 84020",9.0,7.0,8047.0,Unknown,2400000.0
+Draper,"82 E Axis Creek Cv, Draper, UT 84020",3.0,3.0,1564.0,Unknown,499990.0
+Draper,"14757 S Brewster Dr, Draper, UT 84020",4.0,6.0,3677.0,Unknown,935000.0
+Draper,"297 W Bricker Rd, Draper, UT 84020",3.0,4.0,2122.0,Unknown,599000.0
+Draper,"12371 S Parkstone Ct E, Draper, UT 84020",3.0,4.0,2408.0,Unknown,670000.0
+Draper,"835 E Canyon Breeze Ln, Draper, UT 84020",,,,Unknown,1095000.0
+Draper,"14820 S Granite Ridge Ln, Draper, UT 84020",3.0,3.0,1752.0,Unknown,440000.0
+Draper,"14905 S Ox Cart Ln, Draper, UT 84020",3.0,2.0,1528.0,Unknown,405000.0
+Draper,"16065 S Timber Brook Dr, Draper, UT 84020",3.0,3.0,2893.0,Unknown,635000.0
+Draper,"1930 E Aspen Leaf Pl, Draper, UT 84020",4.0,7.0,3736.0,Unknown,805000.0
+Draper,"2001 E Fielding Ln, Draper, UT 84020",4.0,5.0,2730.0,Unknown,669000.0
+Draper,"13160 S 300 E, Draper, UT 84020",2.0,6.0,2116.0,Unknown,639995.0
+Draper,"12890 S Vista Station Blvd, Draper, UT 84020",,,,Unknown,149900.0
+Draper,"1566 Fairway Ridge Rd, Draper, UT 84020",3.0,4.0,3531.0,Unknown,1160000.0
+Draper,"12235 S Ryder Ct, Draper, UT 84020",3.0,6.0,3375.0,Unknown,625000.0
+Draper,"182 E Daisyfield Dr, Draper, UT 84020",2.0,2.0,1156.0,Unknown,390000.0
+Draper,"585 E Wyngate Pointe Ln, Draper, UT 84020",3.0,3.0,2495.0,Unknown,510000.0
+Draper,"1503 Meadow Bluff Ln, Draper, UT 84020",6.0,7.0,8055.0,Unknown,2290000.0
+Draper,"337 E Brayden Way, Draper, UT 84020",3.0,4.0,4215.0,Unknown,755000.0
+Draper,"224 E Spencer Peak Way Unit F4, Draper, UT 84020",2.0,3.0,1169.0,Unknown,320000.0
+Draper,"909 E Rosebud Ct, Draper, UT 84020",4.0,4.0,3459.0,Unknown,575000.0
+Draper,"13920 S Cromwell Ln, Draper, UT 84020",4.0,5.0,4679.0,Unknown,1149900.0
+Draper,"534 E Fox Farm Pl, Draper, UT 84020",3.0,3.0,3734.0,Unknown,925000.0
+Draper,"2154 E Village Vista Dr, Draper, UT 84020",3.0,5.0,3864.0,Unknown,814900.0
+Draper,"12239 S Hannah View Ln #54, Draper, UT 84020",4.0,4.0,3728.0,Unknown,949000.0
+Draper,"11 E Talisman Ave #222, Lehi, UT 84048",3.0,3.0,5834.0,Unknown,1430930.0
+Draper,"2158 E Bald Eagle Ct S, Draper, UT 84020",3.0,4.0,3898.0,Unknown,875000.0
+Draper,"699 E Hillock Ct S #16, Draper, UT 84020",3.0,3.0,1970.0,Unknown,499000.0
+Draper,"352 E Haven Crest Rd, Draper, UT 84020",3.0,4.0,3450.0,Unknown,749000.0
+Draper,"603 Southfork Dr, Draper, UT 84020",4.0,5.0,4574.0,Unknown,1149000.0
+Draper,"13478 S Fallow Creek Ln E, Draper, UT 84020",3.0,3.0,1674.0,Unknown,485000.0
+Draper,"169 E Manilla Dr, Draper, UT 84020",4.0,4.0,3618.0,Unknown,849000.0
+Draper,"13543 S Aintree Ave, Draper, UT 84020",5.0,5.0,6280.0,Unknown,2150000.0
+Draper,"941 E Beartooth Cir, Draper, UT 84020",4.0,5.0,3475.0,Unknown,620000.0
+Draper,"14116 S Timber Ridge Dr, Draper, UT 84020",4.0,5.0,4164.0,Unknown,1250000.0
+Draper,"446 W Amber Glow Ln, Draper, UT 84020",3.0,2.0,1225.0,Unknown,435000.0
+Draper,"847 E Willow Springs Ln S, Draper, UT 84020",,,,Unknown,375000.0
+Draper,"14121 Deer Arch Ln Unit 212, Draper, UT 84020",4.0,5.0,4114.0,Unknown,1149900.0
+Draper,"14119 S Senior Band Rd E, Draper, UT 84020",4.0,4.0,2140.0,Unknown,480000.0
+Draper,"11979 S Draper Ridge Dr, Draper, UT 84020",3.0,3.0,4370.0,Unknown,884900.0
+Draper,"2487 E Canyon Wild Rd #413, Draper Ut Cnty, UT 84020",4.0,4.0,5045.0,Unknown,1149900.0
+Draper,"2203 E Fair Winns Ln, Draper, UT 84020",2.0,2.0,3678.0,Unknown,874900.0
+Draper,"13202 S Sunset Glen Way, Draper, UT 84020",5.0,6.0,5452.0,Unknown,1759900.0
+Draper,"12397 S Relation St, Draper, UT 84020",,,,Unknown,995000.0
+Draper,"340 E Brayden Way, Draper, UT 84020",3.0,3.0,3496.0,Unknown,675000.0
+Draper,"1549 E Patterson Ln, Draper, UT 84020",7.0,5.0,9400.0,Unknown,4650000.0
+Draper,"1370 E Meadow Valley Dr, Draper, UT 84020",3.0,4.0,2892.0,Unknown,699999.0
+Draper,"987 E Deer Arch Ln, Draper, UT 84020",4.0,4.0,3772.0,Unknown,1149000.0
+Draper,"1209 E Bear Hollow Cv, Draper, UT 84020",5.0,5.0,7098.0,Unknown,1799900.0
+Draper,"12838 Hickory Ridge Ln, Draper, UT 84020",5.0,5.0,7500.0,Unknown,2750000.0
+Draper,"114 Bella Monte Dr Unit 1, Draper, UT 84020",2.0,3.0,1214.0,Unknown,370000.0
+Draper,"11708 S Engelmann Dr, Draper, UT 84020",4.0,5.0,5219.0,Unknown,1549900.0
+Draper,"714 E Draper Heights Way, Draper, UT 84020",8.0,6.0,6582.0,Unknown,3249000.0
+Draper,"14637 S Canyon Pointe Rd, Draper, UT 84020",4.0,7.0,4506.0,Unknown,1560000.0
+Draper,"217 E Scenic Peak Cv, Draper, UT 84020",13.0,13.0,7900.0,Unknown,1900000.0
+Draper,"13856 S Cromwell Ln E, Draper, UT 84020",4.0,7.0,3862.0,Unknown,1225000.0
+Draper,"15866 S Mercer Ct, Draper, UT 84020",4.0,5.0,4649.0,Unknown,1275000.0
+Draper,"11694 S Engelmann Dr, Draper, UT 84020",4.0,7.0,5159.0,Unknown,1595000.0
+Draper,"11711 S Halls Creek Rd, Draper, UT 84020",4.0,6.0,4372.0,Unknown,1249260.0
+Draper,"1306 E Victor Ln, Draper, UT 84020",5.0,6.0,5030.0,Unknown,2350000.0
+Draper,"12214 S Pixie Dr, Draper, UT 84020",3.0,3.0,2202.0,Unknown,500000.0
+Draper,"14379 S Champ Cv, Draper, UT 84020",4.0,3.0,2213.0,Unknown,460000.0
+Draper,"283 Nechatel Dr, Draper, UT 84020",4.0,4.0,2436.0,Unknown,600000.0
+Draper,"43 E Talisman Ave #223, Lehi, UT 84048",4.0,4.0,6327.0,Unknown,1686630.0
+Draper,"313 E Endurance Cir S, Draper, UT 84020",4.0,3.0,1889.0,Unknown,550000.0
+Draper,"4369 N Buckstone Way #1390, Lehi, UT 84048",2.0,3.0,1399.0,Unknown,441990.0
+Draper,"4284 N Buckstone Way #1359, Lehi, UT 84048",3.0,4.0,2248.0,Unknown,554990.0
+Draper,"$1,029,119+",3.0,3.0,2389.0,Unknown,1029119.0
+Draper,"14382 S Champ Cv, Draper, UT 84020",4.0,4.0,2554.0,Unknown,639999.0
+Draper,"15 W Talisman Ave #188, Lehi, UT 84048",3.0,3.0,5617.0,Unknown,1426999.0
+Draper,"14388 S Champ Cv E, Draper, UT 84020",4.0,3.0,1952.0,Unknown,499000.0
+Draper,"18 W Talisman Ave #221, Lehi, UT 84048",4.0,4.0,6327.0,Unknown,1736630.0
+Draper,"504 W Maidengrass Way, Draper, UT 84020",3.0,3.0,3011.0,Unknown,799625.0
+Draper,"1492 E Meadow Bluff Ln, Draper, UT 84020",,,,Unknown,299000.0
+Draper,"12958 S 300 E, Draper, UT 84020",,,,Unknown,800000.0
+Draper,"11618 S Douglas Dr, Draper, UT 84020",4.0,4.0,4344.0,Unknown,1230000.0
+Draper,"52 E Golden Privet Dr, Draper, UT 84020",3.0,3.0,2039.0,Unknown,539900.0
+Draper,"2066 E Tivoli Ct, Draper, UT 84020",3.0,6.0,4087.0,Unknown,1485000.0
+Draper,"12542 Stonebridge Cir, Draper, UT 84020",3.0,4.0,3114.0,Unknown,729900.0
+Draper,"1154 E Sunset Dunes Way, Draper, UT 84020",3.0,4.0,4567.0,Unknown,1129000.0
+Draper,"2076 E Ash Down Ln, Draper, UT 84020",4.0,5.0,4796.0,Unknown,1295000.0
+Draper,"14242 S Daisyfield Dr, Draper, UT 84020",2.0,3.0,1240.0,Unknown,405000.0
+Draper,"11984 S Fort Draper Ave #B-8, Draper, UT 84020",3.0,2.0,1088.0,Unknown,399000.0
+Draper,"537 E Levengrove Dr #1157, Lehi, UT 84048",4.0,4.0,2405.0,Unknown,594990.0
+Draper,"4286 N Buckstone Way #1358, Lehi, UT 84048",3.0,3.0,2187.0,Unknown,549990.0
+Draper,"11749 S Halls Rd, Draper, UT 84020",3.0,3.0,4285.0,Unknown,1059847.0
+Draper,"16072 S Fielding Hill Ln, Draper, UT 84020",,,,Unknown,390000.0
+Draper,"248 E 13800 S Unit 27, Draper, UT 84020",3.0,2.0,1759.0,Unknown,434900.0
+Draper,"54 W Talisman Ave #220, Lehi, UT 84048",3.0,3.0,6200.0,Unknown,1584830.0
+Draper,"14412 S Champ Cv E, Draper, UT 84020",5.0,3.0,1952.0,Unknown,499000.0
+Draper,"14383 S Champ Cv, Draper, UT 84020",4.0,3.0,1949.0,Unknown,455000.0
+Draper,"564 E Levengrove Dr #243, Lehi, UT 84048",3.0,3.0,3227.0,Unknown,719990.0
+Draper,"$441,990+",2.0,3.0,1399.0,Unknown,441990.0
+Draper,"71 E Talisman Ave #224, Lehi, UT 84048",3.0,3.0,5635.0,Unknown,1274990.0
+Draper,"654 Wyngate Pointe Ln, Draper, UT 84020",2.0,3.0,2684.0,Unknown,549000.0
+Draper,"348 E Levengrove Dr #238, Lehi, UT 84048",3.0,3.0,3227.0,Unknown,719990.0
+Draper,"11711 S Halls Rd, Draper, UT 84020",4.0,6.0,4949.0,Unknown,1249260.0
+Draper,"14392 S Champ Cv, Draper, UT 84020",4.0,3.0,1962.0,Unknown,499900.0
+Draper,"11749 S Halls Creek Rd, Draper, UT 84020",3.0,3.0,2103.0,Unknown,1059847.0
+Draper,"224 Spencer Peak Way Unit F6, Draper, UT 84020",2.0,3.0,1191.0,Unknown,373500.0
+Draper,"$679,900+",3.0,3.0,2746.0,Unknown,679900.0
+Draper,"11873 Cottage View Ln, Draper, UT 84020",3.0,4.0,2867.0,Unknown,690000.0
+Draper,"11718 S Halls Creek Rd, Draper, UT 84020",4.0,5.0,4562.0,Unknown,1339000.0
+Draper,"307 E Endurance Cir, Draper, UT 84020",4.0,3.0,1952.0,Unknown,525000.0
+Draper,"352 E Mistilake Ln #20, Draper, UT 84020",3.0,3.0,2955.0,Unknown,834900.0
+Draper,"$1,686,630+",4.0,4.0,6327.0,Unknown,1686630.0
+Draper,"$1,299,990+",3.0,3.0,5635.0,Unknown,1299990.0
+Draper,"11637 S Sky Atlas Ln, Draper, UT 84020",3.0,3.0,1558.0,Unknown,488400.0
+Draper,"$874,990+",2.0,3.0,3575.0,Unknown,874990.0
+Draper,"$714,900+",3.0,4.0,3319.0,Unknown,714900.0
+Draper,"4272 N Buckstone Way #1362, Lehi, UT 84048",3.0,3.0,2187.0,Unknown,569990.0
+Draper,"12959 S Fort St, Draper, UT 84020",,,,Unknown,1199999.0
+Draper,"4290 N Buckstone Way #1357, Lehi, UT 84048",3.0,3.0,2187.0,Unknown,569990.0
+Draper,"$1,430,930+",3.0,3.0,5850.0,Unknown,1430930.0
+Draper,"11673 S Halls Rd, Draper, UT 84020",2.0,3.0,3799.0,Unknown,998500.0
+Draper,"4276 N Buckstone Way #1361, Lehi, UT 84048",3.0,3.0,2187.0,Unknown,549990.0
+Draper,"$1,069,990+",3.0,3.0,4416.0,Unknown,1069990.0
+Draper,"4337 N Buckstone Way #1382, Lehi, UT 84048",2.0,3.0,1399.0,Unknown,439990.0
+Draper,"340 E Levengrove Dr #237, Lehi, UT 84048",3.0,3.0,3097.0,Unknown,704990.0
+Draper,"$549,990+",3.0,3.0,2187.0,Unknown,549990.0
+Draper,"$594,990+",3.0,3.0,2405.0,Unknown,594990.0
+Draper,"4348 N Braiken Ridge Dr #109, Lehi, UT 84048",3.0,3.0,4416.0,Unknown,1069990.0
+Draper,"332 E Levengrove Dr #236, Lehi, UT 84048",3.0,3.0,3227.0,Unknown,709990.0
+Draper,"11673 S Halls Creek Rd, Draper, UT 84020",3.0,4.0,1905.0,Unknown,998500.0
+Draper,"$1,249,260+",3.0,3.0,2640.0,Unknown,1249260.0
+Draper,"1293 E Fawn Pointe Ct S, Draper, UT 84020",,,,Unknown,575000.0
+Draper,"$799,625+",3.0,3.0,2073.0,Unknown,799625.0
+Draper,"$1,339,000+",3.0,2.0,2330.0,Unknown,1339000.0
+Draper,"$554,990+",3.0,4.0,2248.0,Unknown,554990.0
+Draper,"$709,990+",3.0,3.0,3277.0,Unknown,709990.0
+Draper,"$1,059,847+",3.0,3.0,2103.0,Unknown,1059847.0
+Draper,"$704,990+",3.0,3.0,3011.0,Unknown,704990.0
+Draper,"11781 S Halls Creek Rd, Draper, UT 84020",3.0,3.0,2389.0,Unknown,1029119.0
+Draper,"14407 S Champ Cv, Draper, UT 84020",4.0,3.0,1949.0,Unknown,675000.0
+Draper,"$998,500+",3.0,4.0,1905.0,Unknown,998500.0
+Draper,"1565 E Trail Crest Ct, Draper, UT 84020",,,,Unknown,740000.0
+Draper,"11781 S Halls Rd, Draper, UT 84020",3.0,3.0,3652.0,Unknown,1029119.0
+Draper,"$675,900+",3.0,3.0,2598.0,Unknown,675900.0
+Draper,"4254 N Buckstone Way #1365, Lehi, UT 84048",3.0,4.0,2248.0,Unknown,554990.0
+Draper,"15193 S Eagle Crest Dr, Draper, UT 84020",,,,Unknown,360000.0
+Draper,"14793 S Vintage View Ln, Draper, UT 84020",,,,Unknown,1500000.0
+Draper,"15219 S Eagle Crest Dr, Draper, UT 84020",,,,Unknown,720000.0
+Draper,"1846 Seven Oaks Ln, Draper, UT 84020",,,,Unknown,500000.0
+Draper,"1349 Elk Glen Dr, Draper, UT 84020",,,,Unknown,525000.0
+Draper,"1314 Victors Way, Draper, UT 84020",,,,Unknown,825000.0
+Draper,"15574 S Mercer Ct, Draper, UT 84020",,,,Unknown,330000.0
+Draper,"14566 S Canyon End Dr E, Alpine, UT 84004",,,,Unknown,471900.0
+Draper,"14673 S Ravine Rock Way E, Draper, UT 84020",,,,Unknown,449000.0
+Draper,"14849 Saddle Leaf Ct, Draper, UT 84020",,,,Unknown,399800.0
+Draper,"2578 E Canyon Edge Dr, Draper, UT 84020",,,,Unknown,428400.0
+Draper,$--,,,,Unknown,
+Sandy,"9217 S Jefferson Cv, Sandy, UT 84070",2.0,2.0,949.0,Unknown,315000.0
+Sandy,"11499 S High Mountain Dr, Sandy, UT 84092",4.0,6.0,3000.0,Unknown,839999.0
+Sandy,"1935 E Brandon Park Pl S, Sandy, UT 84092",5.0,5.0,5001.0,Unknown,1249900.0
+Sandy,"10077 Majestic Canyon Rd, Sandy, UT 84092",3.0,5.0,2969.0,Unknown,1165000.0
+Sandy,"8318 S Ridge Point Rd, Sandy, UT 84093",5.0,5.0,5593.0,Unknown,1500000.0
+Sandy,"8479 S Escalante Dr, Sandy, UT 84093",4.0,5.0,3437.0,Unknown,1650000.0
+Sandy,"10588 S Wasatch Blvd, Sandy, UT 84092",3.0,4.0,8290.0,Unknown,1950000.0
+Sandy,"2098 E 10140 S, Sandy, UT 84092",3.0,4.0,2998.0,Unknown,785000.0
+Sandy,"504 E 9765 S, Sandy, UT 84070",3.0,4.0,2000.0,Unknown,550000.0
+Sandy,Another home for you,,,,Unknown,
+Sandy,"1470 E Shoshone Ave, Sandy, UT 84092",4.0,4.0,3990.0,Unknown,975000.0
+Sandy,"2416 E 10305 S, Sandy, UT 84092",3.0,5.0,3166.0,Unknown,775000.0
+Sandy,"3667 E Little Cottonwood Rd #1, Sandy, UT 84092",5.0,7.0,6156.0,Unknown,2899999.0
+Sandy,"3381 E 9980 S, Sandy, UT 84092",4.0,4.0,5120.0,Unknown,3150000.0
+Sandy,"9 S Pepperwood Point, Sandy, UT 84092",4.0,6.0,5644.0,Unknown,1479900.0
+Sandy,"9623 S Tannenbaum Cv, Sandy, UT 84092",5.0,5.0,5248.0,Unknown,2099000.0
+Sandy,"1837 E Richard Rd, Sandy, UT 84093",5.0,9.0,4526.0,Unknown,1190000.0
+Sandy,"867 E 7905 S, Sandy, UT 84094",3.0,4.0,1842.0,Unknown,569000.0
+Sandy,"744 Sweet Meadow Ln, Sandy, UT 84070",3.0,4.0,1865.0,Unknown,540000.0
+Sandy,"859 E 8600 S, Sandy, UT 84094",4.0,6.0,5812.0,Unknown,989000.0
+Sandy,"8 S Altawood Dr, Sandy, UT 84092",4.0,5.0,5318.0,Unknown,1450000.0
+Sandy,"8752 S Altacove Dr, Sandy, UT 84093",4.0,5.0,2589.0,Unknown,675000.0
+Sandy,"3093 E Scenic Valley Ln, Sandy, UT 84092",5.0,5.0,6568.0,Unknown,1450000.0
+Sandy,"1 Pepperwood Pointe Ln, Sandy, UT 84092",7.0,6.0,6879.0,Unknown,2399900.0
+Sandy,"1384 E Sudbury Ave, Sandy, UT 84093",2.0,4.0,1842.0,Unknown,615000.0
+Sandy,"9510 S 2280 E, Sandy, UT 84092",4.0,4.0,2646.0,Unknown,799900.0
+Sandy,"11466 Cherry Hill Dr, Sandy, UT 84094",4.0,4.0,3268.0,Unknown,795000.0
+Sandy,"9725 S Ruskin Cir, Sandy, UT 84092",4.0,6.0,4851.0,Unknown,1450000.0
+Sandy,"7909 S Twelve Pines Dr, Sandy, UT 84094",4.0,5.0,2882.0,Unknown,885000.0
+Sandy,"9571 S David St E, Sandy, UT 84070",2.0,4.0,1838.0,Unknown,560000.0
+Sandy,"521 E 8045 S, Sandy, UT 84070",2.0,4.0,1800.0,Unknown,544900.0
+Sandy,"11058 Sandy Creek Dr, Sandy, UT 84094",2.0,4.0,1824.0,Unknown,615000.0
+Sandy,"2931 E Robidoux Rd S, Sandy, UT 84093",4.0,5.0,3992.0,Unknown,1166000.0
+Sandy,"11 E Cross Hill Ln, Sandy, UT 84092",8.0,7.0,10564.0,Unknown,7250000.0
+Sandy,"2027 E 10095 S, Sandy, UT 84092",4.0,6.0,2896.0,Unknown,840000.0
+Sandy,"416 E 8260 S, Sandy, UT 84070",2.0,4.0,2128.0,Unknown,534999.0
+Sandy,"8327 S Romaine Dr, Sandy, UT 84070",2.0,3.0,1647.0,Unknown,499000.0
+Sandy,"2774 Willow Wick Dr, Sandy, UT 84093",3.0,6.0,3646.0,Unknown,875000.0
+Sandy,"11922 S Bluff View Dr, Sandy, UT 84092",3.0,4.0,3041.0,Unknown,779000.0
+Sandy,"1079 E 8320 S, Sandy, UT 84094",3.0,4.0,2120.0,Unknown,439900.0
+Sandy,"9092 S Enchanted Oak Ln E, Sandy, UT 84094",4.0,3.0,2185.0,Unknown,575000.0
+Sandy,"1656 E Paulista Way, Sandy, UT 84093",3.0,6.0,3066.0,Unknown,669900.0
+Sandy,"12080 S Mill Ridge Cir, Sandy, UT 84094",3.0,6.0,2676.0,Unknown,745000.0
+Sandy,"1482 Waters Ln, Sandy, UT 84093",2.0,5.0,2112.0,Unknown,559000.0
+Sandy,"785 E Lafayette St, Sandy, UT 84094",3.0,4.0,1894.0,Unknown,615000.0
+Sandy,"9468 Turnpike Ln, Sandy, UT 84070",1.0,3.0,1756.0,Unknown,425000.0
+Sandy,"9239 S Brighton View Dr, Sandy, UT 84070",3.0,5.0,3255.0,Unknown,734900.0
+Sandy,"90 W Cottage Ave, Sandy, UT 84070",3.0,5.0,2786.0,Unknown,699000.0
+Sandy,"16 Snow Forest Ln, Sandy, UT 84092",8.0,7.0,9152.0,Unknown,2899900.0
+Sandy,"744 E 8425 S, Sandy, UT 84094",2.0,3.0,1300.0,Unknown,469900.0
+Sandy,"627 E Hilo St, Sandy, UT 84070",3.0,3.0,1850.0,Unknown,584900.0
+Sandy,"9203 S 220 E, Sandy, UT 84070",3.0,4.0,2134.0,Unknown,565000.0
+Sandy,"10280 S Dimple Dell Rd, Sandy, UT 84092",6.0,6.0,8164.0,Unknown,2849000.0
+Sandy,"1317 E Knollwood Dr, Sandy, UT 84092",3.0,5.0,3086.0,Unknown,729000.0
+Sandy,"359 E 8400 S, Sandy, UT 84070",3.0,4.0,2234.0,Unknown,490000.0
+Sandy,"748 E Silver Sage Dr, Sandy, UT 84094",3.0,5.0,3036.0,Unknown,689000.0
+Sandy,"9485 S Fairway View Dr, Sandy, UT 84070",4.0,3.0,1746.0,Unknown,440000.0
+Sandy,"10251 S 535 E, Sandy, UT 84070",2.0,4.0,1905.0,Unknown,599000.0
+Sandy,"11940 S Pineridge Rd, Sandy, UT 84094",3.0,5.0,2790.0,Unknown,849900.0
+Sandy,"11308 S Hawkwood Dr, Sandy, UT 84094",3.0,5.0,2181.0,Unknown,675000.0
+Sandy,"1228 E Northeden Cir, Sandy, UT 84094",3.0,4.0,2224.0,Unknown,709000.0
+Sandy,"9926 S Lannae Dr, Sandy, UT 84094",4.0,5.0,3163.0,Unknown,789000.0
+Sandy,"828 Chartres Ave, Sandy, UT 84070",2.0,2.0,1393.0,Unknown,495000.0
+Sandy,"11789 S Nicklaus Rd, Sandy, UT 84092",4.0,5.0,6408.0,Unknown,1215000.0
+Sandy,"8492 Mesa Dr, Sandy, UT 84093",3.0,5.0,3636.0,Unknown,999900.0
+Sandy,"8967 S Cobble Canyon Ln, Sandy, UT 84093",5.0,7.0,4496.0,Unknown,1399000.0
+Sandy,"807 E Dusty Rock Cir, Sandy, UT 84094",3.0,4.0,2004.0,Unknown,699990.0
+Sandy,"2092 E 11270 S, Sandy, UT 84092",3.0,5.0,3449.0,Unknown,950000.0
+Sandy,"448 E 9150 S, Sandy, UT 84070",2.0,3.0,1976.0,Unknown,548999.0
+Sandy,"18 Snow Forest Ln, Sandy, UT 84092",10.0,7.0,13474.0,Unknown,4490000.0
+Sandy,"8732 S 620 E, Sandy, UT 84070",2.0,2.0,1024.0,Unknown,289000.0
+Sandy,"16 Gatehouse Ln, Sandy, UT 84092",5.0,5.0,4943.0,Unknown,1999000.0
+Sandy,"717 E Sand Dollar Dr, Sandy, UT 84094",3.0,3.0,2213.0,Unknown,499000.0
+Sandy,"696 E Williamsburg Park Cir, Sandy, UT 84070",2.0,2.0,1325.0,Unknown,355555.0
+Sandy,"1797 E Ski View Dr, Sandy, UT 84092",3.0,6.0,2260.0,Unknown,745900.0
+Sandy,"35 E Lone Hollow Dr, Sandy, UT 84092",6.0,8.0,8413.0,Unknown,1749900.0
+Sandy,"2196 E Thistlewood Way S, Sandy, UT 84092",3.0,3.0,1944.0,Unknown,685000.0
+Sandy,"361 E 10450 S, Sandy, UT 84070",2.0,4.0,1902.0,Unknown,565000.0
+Sandy,"876 E Chariot Dr, Sandy, UT 84094",2.0,5.0,2184.0,Unknown,554900.0
+Sandy,"10695 S Dielsdorf Rd E, Sandy, UT 84092",4.0,5.0,4188.0,Unknown,979900.0
+Sandy,"1653 E Crescent View Cir, Sandy, UT 84092",5.0,4.0,4849.0,Unknown,1269900.0
+Sandy,"87 E Pioneer Ave, Sandy, UT 84070",1.0,3.0,1927.0,Unknown,469900.0
+Sandy,"11448 S 1380 E, Sandy, UT 84092",5.0,6.0,5408.0,Unknown,1350000.0
+Sandy,"10868 Prescott Dr, Sandy, UT 84092",5.0,6.0,7146.0,Unknown,1849900.0
+Sandy,"8234 S Grambling Way, Sandy, UT 84094",3.0,5.0,2804.0,Unknown,650000.0
+Sandy,"569 E Aloha Ln, Sandy, UT 84070",2.0,4.0,1580.0,Unknown,575000.0
+Sandy,"2163 E Borg Dr, Sandy, UT 84092",3.0,4.0,2406.0,Unknown,719900.0
+Sandy,"11802 S Hidden Brook Blvd, Sandy, UT 84092",4.0,5.0,5671.0,Unknown,1525000.0
+Sandy,"9763 S Chylene Dr, Sandy, UT 84092",3.0,6.0,4058.0,Unknown,1175000.0
+Sandy,"12166 S Fairway Cir, Sandy, UT 84092",3.0,5.0,3712.0,Unknown,975000.0
+Sandy,"10193 S Majestic Canyon Rd, Sandy, UT 84092",4.0,5.0,3660.0,Unknown,1250000.0
+Sandy,"1624 E Wood Glen Rd, Sandy, UT 84092",3.0,4.0,2298.0,Unknown,764998.0
+Sandy,"2257 Karalee Way, Sandy, UT 84092",3.0,4.0,2800.0,Unknown,884900.0
+Sandy,"1418 E Eagle Cliff Ct, Sandy, UT 84092",3.0,4.0,3594.0,Unknown,635000.0
+Sandy,"1420 E Firelight Way, Sandy, UT 84092",4.0,4.0,3676.0,Unknown,799900.0
+Sandy,"888 E Dupler Rd, Sandy, UT 84094",3.0,5.0,2204.0,Unknown,659000.0
+Sandy,"1371 E 8600 S, Sandy, UT 84093",2.0,3.0,2976.0,Unknown,625000.0
+Sandy,"10847 S Hiddenwood Dr, Sandy, UT 84092",5.0,6.0,5801.0,Unknown,2399000.0
+Sandy,"819 W Jordan Oaks Ct, Sandy, UT 84070",3.0,3.0,1741.0,Unknown,525000.0
+Sandy,"8947 S 500 E, Sandy, UT 84070",3.0,5.0,2606.0,Unknown,719900.0
+Sandy,"5 Quietwood Ln, Sandy, UT 84092",6.0,7.0,6154.0,Unknown,1499999.0
+Sandy,"7635 S Lark Meadow Cv, Midvale, UT 84047",2.0,2.0,1160.0,Unknown,370000.0
+Sandy,"2508 E Robidoux Rd S, Sandy, UT 84093",4.0,6.0,3634.0,Unknown,1290000.0
+Sandy,"221 E Jordan View Dr S, Sandy, UT 84070",2.0,2.0,840.0,Unknown,55000.0
+Sandy,"1584 E Petunia Way, Sandy, UT 84092",3.0,4.0,3664.0,Unknown,799999.0
+Sandy,"10873 S Lostwood Dr, Sandy, UT 84092",3.0,5.0,3720.0,Unknown,1549000.0
+Sandy,"1433 E Plata Way, Sandy, UT 84093",3.0,4.0,3000.0,Unknown,849900.0
+Sandy,"8364 S Etienne Way, Sandy, UT 84093",4.0,5.0,5897.0,Unknown,2800000.0
+Sandy,"8649 S Alta Cove Dr, Sandy, UT 84093",3.0,4.0,3255.0,Unknown,846000.0
+Sandy,"11382 S Canyon Falls Ln, Sandy, UT 84092",5.0,5.0,5523.0,Unknown,1540000.0
+Sandy,"9 Windsong, Sandy, UT 84092",7.0,5.0,10100.0,Unknown,9000000.0
+Sandy,"10241 S Dimple Dell Ln, Sandy, UT 84092",6.0,5.0,6474.0,Unknown,2985900.0
+Sandy,"10673 S Bridlewood Ln, Sandy, UT 84092",3.0,4.0,2876.0,Unknown,715000.0
+Sandy,"362 E 9150 S, Sandy, UT 84070",2.0,3.0,2340.0,Unknown,685000.0
+Sandy,"11202 S 1000 E, Sandy, UT 84094",5.0,6.0,5073.0,Unknown,1395500.0
+Sandy,"2156 E Falcon Way, Sandy, UT 84093",3.0,4.0,2761.0,Unknown,643000.0
+Sandy,"2192 E High Mesa Dr, Sandy, UT 84092",3.0,5.0,4124.0,Unknown,940000.0
+Sandy,"7975 S Showcase Ln, Sandy, UT 84094",3.0,4.0,2424.0,Unknown,720000.0
+Sandy,"9969 S Altamont Dr E, Sandy, UT 84092",6.0,6.0,7005.0,Unknown,3250000.0
+Sandy,"10538 S Bay Meadow Dr, Sandy, UT 84092",4.0,4.0,2270.0,Unknown,814900.0
+Sandy,"77 W Evening Star Way, Sandy, UT 84070",2.0,2.0,1454.0,Unknown,339900.0
+Sandy,"10868 Ascot Pkwy, Sandy, UT 84092",6.0,8.0,8829.0,Unknown,2300000.0
+Sandy,"1456 Firelight Way, Sandy, UT 84092",4.0,6.0,5008.0,Unknown,925000.0
+Sandy,"9884 S Cascade Park Dr, Sandy, UT 84070",3.0,4.0,3736.0,Unknown,729950.0
+Sandy,"1492 E Sandy Hills Dr, Sandy, UT 84093",3.0,6.0,2872.0,Unknown,750000.0
+Sandy,"2342 E Charros Rd, Sandy, UT 84092",3.0,6.0,4844.0,Unknown,1299900.0
+Sandy,"8808 S Oxford Cir W, Sandy, UT 84070",2.0,3.0,1175.0,Unknown,101000.0
+Sandy,"194 W Albion Village Way #303, Sandy, UT 84070",2.0,2.0,923.0,Unknown,294000.0
+Sandy,"9184 S Jefferson Pl #2F, Sandy, UT 84070",2.0,2.0,949.0,Unknown,314900.0
+Sandy,"1242 Earl Way, Sandy, UT 84094",4.0,3.0,2582.0,Unknown,645000.0
+Sandy,"7 Rollingwood Ln, Sandy, UT 84092",3.0,4.0,3664.0,Unknown,1399900.0
+Sandy,"350 E 7635 S, Midvale, UT 84047",3.0,3.0,1701.0,Unknown,499900.0
+Sandy,"8522 S Solar Way E #8522, Sandy, UT 84070",2.0,3.0,1344.0,Unknown,95000.0
+Sandy,"8329 S Escalante Dr, Sandy, UT 84093",3.0,5.0,3550.0,Unknown,1300000.0
+Sandy,"170 W Albion Village Way S #202, Sandy, UT 84070",2.0,3.0,1227.0,Unknown,337700.0
+Sandy,"635 E Williamsburg Park Cir S, Sandy, UT 84070",2.0,3.0,1296.0,Unknown,364900.0
+Sandy,"8722 S Oakwood Park Cir, Sandy, UT 84094",3.0,5.0,2749.0,Unknown,469000.0
+Sandy,"89 Lone Hollow Dr #1026, Sandy, UT 84092",7.0,8.0,10585.0,Unknown,2399000.0
+Sandy,"11551 S Woodhampton Dr, Sandy, UT 84092",5.0,6.0,7650.0,Unknown,1252000.0
+Sandy,"218 E Golden Willow Cir, Sandy, UT 84070",3.0,5.0,3960.0,Unknown,815000.0
+Sandy,"11446 S Mountain Ridge Cir, Sandy, UT 84092",5.0,6.0,4936.0,Unknown,1349000.0
+Sandy,"11943 S Autumn Ridge Dr, Sandy, UT 84092",4.0,4.0,6174.0,Unknown,1379000.0
+Sandy,"2724 E Mount Jordan Rd, Sandy, UT 84092",4.0,5.0,5238.0,Unknown,1549500.0
+Sandy,"8373 S 1100 E #39, Sandy, UT 84094",4.0,3.0,2296.0,Unknown,439900.0
+Sandy,"8307 S Durham St, Sandy, UT 84070",3.0,3.0,2176.0,Unknown,570000.0
+Sandy,"10754 S 1225 E, Sandy, UT 84094",3.0,6.0,3344.0,Unknown,1250000.0
+Sandy,"8780 S 250 E, Sandy, UT 84070",2.0,3.0,1164.0,Unknown,405000.0
+Sandy,"1074 Black Forest Dr, Sandy, UT 84094",5.0,5.0,4914.0,Unknown,1250000.0
+Sandy,"9750 S Indian Ridge Dr, Sandy, UT 84092",5.0,7.0,4952.0,Unknown,949900.0
+Sandy,"99 E Lone Hollow Cv, Sandy, UT 84092",6.0,6.0,6359.0,Unknown,2499000.0
+Sandy,"8629 S Vaquero Dr, Sandy, UT 84094",3.0,6.0,2376.0,Unknown,575000.0
+Sandy,"1467 E Pimlico Pl, Sandy, UT 84092",4.0,5.0,4062.0,Unknown,1400000.0
+Sandy,"10705 S 300 E, Sandy, UT 84070",3.0,5.0,3952.0,Unknown,1250000.0
+Sandy,"8483 S Terrace Dr, Sandy, UT 84093",3.0,5.0,3544.0,Unknown,876700.0
+Sandy,"7819 S Spruce Tree Ln, Sandy, UT 84094",4.0,4.0,1947.0,Unknown,540000.0
+Sandy,"262 E Hidden View Dr #94, Sandy, UT 84070",2.0,2.0,950.0,Unknown,65000.0
+Sandy,"10346 S Grayrock Ct, Sandy, UT 84092",4.0,4.0,4464.0,Unknown,2199990.0
+Sandy,"8322 S Levine Ln Unit 111, Sandy, UT 84070",3.0,4.0,2938.0,Unknown,797000.0
+Sandy,"8081 S Paper Dr #235, Sandy, UT 84070",3.0,4.0,2748.0,Unknown,749900.0
+Sandy,"1320 E Woodhill Cir, Sandy, UT 84092",3.0,5.0,2586.0,Unknown,812500.0
+Sandy,"10665 S Dimple Dell Dr E, Sandy, UT 84092",4.0,5.0,4984.0,Unknown,4250000.0
+Sandy,"1 S Crosshill Ln, Sandy, UT 84092",8.0,7.0,9080.0,Unknown,3295000.0
+Sandy,"8109 S Cottonwood Hills Cir, Sandy, UT 84094",3.0,2.0,1680.0,Unknown,415000.0
+Sandy,"8506 S Willow Creek Dr, Sandy, UT 84093",4.0,6.0,5940.0,Unknown,1599900.0
+Sandy,"136 W Freedom Ave S #136, Sandy, UT 84070",2.0,2.0,900.0,Unknown,55000.0
+Sandy,"10637 S Crescent Bend Dr, Sandy, UT 84070",5.0,5.0,5411.0,Unknown,1450000.0
+Sandy,"7824 S Sequoia Tree Ln, Sandy, UT 84094",4.0,4.0,2132.0,Unknown,529900.0
+Sandy,"10240 Locksley Rd, Sandy, UT 84092",3.0,5.0,2585.0,Unknown,710000.0
+Sandy,"11362 S Crescent Park Way E #8, Sandy, UT 84070",2.0,3.0,1200.0,Unknown,92900.0
+Sandy,"2676 E Hill Climb Cir, Sandy, UT 84092",5.0,5.0,7277.0,Unknown,1744000.0
+Sandy,"9566 S Bernese Ln, Sandy, UT 84092",5.0,3.0,7175.0,Unknown,2899680.0
+Sandy,"263 E Water Mill Way #210, Midvale, UT 84070",3.0,4.0,2736.0,Unknown,734520.0
+Sandy,"170 Albion Village Way APT 201, Sandy, UT 84070",2.0,2.0,1099.0,Unknown,315000.0
+Sandy,"9215 Jefferson Cv, Sandy, UT 84070",2.0,2.0,949.0,Unknown,315000.0
+Sandy,"276 E Hidden View Dr #98, Sandy, UT 84070",2.0,3.0,1600.0,Unknown,115000.0
+Sandy,"17 W Tiny Wood Dr S, Sandy, UT 84070",2.0,3.0,955.0,Unknown,114500.0
+Sandy,"8643 Vaquero Dr, Sandy, UT 84094",3.0,6.0,2798.0,Unknown,795000.0
+Sandy,"574 Aloha Ln, Sandy, UT 84070",2.0,3.0,1728.0,Unknown,535000.0
+Sandy,"3316 E Lone Springs Cv, Sandy, UT 84092",3.0,4.0,5500.0,Unknown,2920000.0
+Sandy,"7910 Pear Tree Cir, Sandy, UT 84094",3.0,4.0,2920.0,Unknown,698000.0
+Sandy,"244 Crescent Pkwy #206, Sandy, UT 84070",2.0,3.0,1152.0,Unknown,94900.0
+Sandy,"2148 E Pinecrest Ln S, Sandy, UT 84092",6.0,6.0,6837.0,Unknown,1575000.0
+Sandy,"132 E Chambord Ct E, Sandy, UT 84070",3.0,3.0,2176.0,Unknown,560000.0
+Sandy,"11129 S 2125 E, Sandy, UT 84092",3.0,5.0,3949.0,Unknown,1499900.0
+Sandy,"8447 S Mayfly Way, Sandy, UT 84070",4.0,3.0,2294.0,Unknown,558500.0
+Sandy,"$2,899,680+",2.0,1.0,3554.0,Unknown,2899680.0
+Sandy,"41 W Crawford Pl S, Sandy, UT 84070",2.0,3.0,980.0,Unknown,89999.0
+Sandy,"340 E 7635 S, Midvale, UT 84047",3.0,3.0,1701.0,Unknown,539900.0
+Sandy,"7613 S 300 E, Midvale, UT 84047",12.0,12.0,6718.0,Unknown,2149000.0
+Sandy,"257 E Water Mill Way #211, Sandy, UT 84070",3.0,3.0,2598.0,Unknown,719900.0
+Sandy,"265 E 8880 S APT 12, Sandy, UT 84070",1.0,2.0,970.0,Unknown,264900.0
+Sandy,"11902 S Autumn Ridge Dr, Sandy, UT 84092",5.0,7.0,6322.0,Unknown,1980000.0
+Sandy,"136 E Chambord Ct S, Sandy, UT 84070",3.0,3.0,2182.0,Unknown,530000.0
+Sandy,"144 E Chambord Ct S, Sandy, UT 84070",3.0,3.0,2176.0,Unknown,560000.0
+Sandy,"138 E Chambord Ct S, Sandy, UT 84070",3.0,3.0,2182.0,Unknown,530000.0
+Sandy,"330 E 7635 S, Midvale, UT 84047",3.0,3.0,1701.0,Unknown,529700.0
+Sandy,"10247 S Elberta Ln #16, Sandy, UT 84092",4.0,5.0,5579.0,Unknown,3200000.0
+Sandy,"180 W Albion Village Way #301, Sandy, UT 84070",2.0,2.0,1099.0,Unknown,369999.0
+Sandy,"254 E Water Mill Way #227, Midvale, UT 84070",2.0,3.0,2898.0,Unknown,733870.0
+Sandy,"412 E 8760 S, Sandy, UT 84070",3.0,4.0,4670.0,Unknown,1199900.0
+Sandy,"10480 S Seven Springs Cir, Sandy, UT 84092",,,,Unknown,675000.0
+Sandy,"140 E Chambord Ct S, Sandy, UT 84070",3.0,3.0,2182.0,Unknown,530000.0
+Sandy,"807 E Whisper Cove Rd, Sandy, UT 84094",4.0,5.0,3246.0,Unknown,749999.0
+Sandy,"461 W 9260 S #18, Sandy, UT 84070",2.0,3.0,1310.0,Unknown,135000.0
+Sandy,"11309 S Jordan Meadows Ln #199, Sandy, UT 84070",2.0,3.0,1241.0,Unknown,124900.0
+Sandy,"354 E 7635 S, Midvale, UT 84047",6.0,6.0,3682.0,Unknown,1074000.0
+Sandy,"8812 S Stratford Cir, Sandy, UT 84070",1.0,3.0,1100.0,Unknown,69900.0
+Sandy,"56 E Apollo Way, Sandy, UT 84070",1.0,2.0,761.0,Unknown,84999.0
+Sandy,"37 W Crawford Pl S, Sandy, UT 84070",1.0,2.0,728.0,Unknown,49000.0
+Sandy,"33 E Apollo Way, Sandy, UT 84070",2.0,3.0,1100.0,Unknown,87000.0
+Sandy,"10667 Hidden Ridge Ln, Sandy, UT 84092",,,,Unknown,899000.0
+Sandy,"9354 S North Little Cottonwood Rd, Sandy, UT 84092",,,,Unknown,16485000.0
+Sandy,"1924 E Viscounti Dr, Sandy, UT 84093",,,10454.0,Unknown,299000.0
+Sandy,"11182 S 1000 E, Sandy, UT 84094",,,10019.0,Unknown,495000.0
+Sandy,"65 E 11000 S, Sandy, UT 84070",,,7841.0,Unknown,280000.0
+Sandy,"2670 E Bridger Blvd S, Sandy, UT 84093",,,,Unknown,700000.0
+Sandy,"3316 E Lone Springs Cv S, Sandy, UT 84092",,,,Unknown,1050000.0
+Sandy,"3738 E Catamount Ridge Way, Sandy, UT 84092",,,,Unknown,950000.0
+Sandy,"3793 E Quail Hill Ln S, Sandy, UT 84092",,,,Unknown,1325000.0
+Sandy,"10946 S Brand Ln E, Sandy, UT 84070",,,,Unknown,583000.0
+Sandy,"10480 S SEVEN SPRINGS CIR #23, Sandy, UT 84092",,,,Unknown,675000.0
+Sandy,"10973 S Brand Ln E, Sandy, UT 84070",,,,Unknown,636000.0
+Sandy,"3787 E Quail Hill Ln S, Sandy, UT 84092",,,,Unknown,1395000.0
+Sandy,"1 Carriagewood Cv, Sandy, UT 84092",,,,Unknown,1199900.0
+Sandy,"9942 S Altamont Dr E, Sandy, UT 84092",,,,Unknown,950000.0
+Sandy,"5 E Bent Hollow Ln, Sandy, UT 84092",,,,Unknown,1295000.0
+Sandy,"9677 S Quail Hill Ln, Sandy, UT 84092",,,,Unknown,995000.0
+Sandy,"15 S Bentwood Ln E, Sandy, UT 84092",,,,Unknown,1199900.0
+Sandy,"9789 S 285 E, Sandy, UT 84070",5.0,5.0,2184.0,Unknown,593.0
+Sandy,$--,,,,Unknown,
